@@ -550,6 +550,7 @@ collections:
                 value_field: "empresas.*.nombre"
                 required: false
                 hint: "Dejalo VACÍO: el sitio detecta la empresa solo por el canal de YouTube. Elegila acá solo si querés forzar este video en un botón puntual. Las empresas se editan en Extras > Empresas."
+              - { label: "Serie relacionada (opcional)", name: serie, widget: string, required: false, hint: "Escribí el mismo nombre en todos los videos que pertenezcan a la misma serie. Ejemplo: Love On Hire. No pongas aquí el nombre de la productora." }
               - { label: "Título para Google (SEO)", name: seoTitle, widget: string, required: false, hint: "Opcional. Es el título azul de Google. Si lo dejás vacío se usa el título del video + el nombre del sitio." }
               - { label: "Descripción para Google (SEO)", name: seoDescription, widget: text, required: false, hint: "Opcional. 120 a 155 caracteres. Si la dejás vacía se usa el comienzo del texto de la página." }
               - { label: "Imagen para compartir en redes", name: ogImage, widget: image, required: false, choose_url: false, hint: "Opcional. Ideal 1200×630. Si la dejás vacía se usa la miniatura del video de YouTube." }

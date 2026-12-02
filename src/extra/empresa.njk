@@ -26,11 +26,14 @@ eleventyComputed:
   {% set productoras = extrasEmpresas %}
   {% include "extra-filtros.njk" %}
 
-  <div class="grid-tarjetas grid-2">
-    {% for video in ep.items %}
-      {% include "tarjeta-video.njk" %}
-    {% endfor %}
-  </div>
+  {% for grupo in ep.grupos %}
+    {% if grupo.nombre %}<h2 class="extras-serie-titulo">{{ grupo.nombre }}</h2>{% endif %}
+    <div class="grid-tarjetas grid-2">
+      {% for video in grupo.items %}
+        {% include "tarjeta-video.njk" %}
+      {% endfor %}
+    </div>
+  {% endfor %}
 
   {% if ep.total > 1 %}
   <nav class="paginacion" aria-label="Paginación de Extras de {{ ep.empresa }}">
