@@ -361,6 +361,10 @@ html[data-tema="oscuro"] .btn-modo-oscuro .icono-luna { display: block; }
 .grid-tarjetas.grid-2 {
   grid-template-columns: repeat(2, 1fr);
 }
+/* Extras/productoras: la última tarjeta ocupa ambas columnas si queda sola. */
+.grid-tarjetas.grid-2 > .tarjeta-video-caja:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
 
 /* Tarjeta de serie (estilo Netflix) */
 .tarjeta-serie {

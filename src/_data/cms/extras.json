@@ -1,6 +1,92 @@
 {
   "items": [
     {
+      "youtubeId": "Xho5ygend2I",
+      "titulo": "[Behind The Scenes] ทำความรู้จักแก๊ง TOXXXXXIN✨ | Oxytoxin จุนใจไอดาว EP.1",
+      "slug": "behind-the-scenes-oxytoxin-ep1",
+      "serie": "Oxytoxin"
+    },
+    {
+      "youtubeId": "qh4qlM4hUSU",
+      "titulo": "[Eng Sub] Reaction EP.3 | Love Me To Hurt Me รัก = ร้าย",
+      "slug": "reaction-ep3-love-me-to-hurt-me",
+      "serie": "Love Me To Hurt Me"
+    },
+    {
+      "youtubeId": "ozq9a8QHy5g",
+      "titulo": "Reaction EP.1 | Pls Love รักได้ไหม | 3Plus",
+      "slug": "reaction-ep1-pls-love-3plus",
+      "serie": "Pls Love"
+    },
+    {
+      "youtubeId": "5crhZaO-a1g",
+      "titulo": "REACTION | AI Girl Series จะ Gen จนกว่าจะเจอ EP.2",
+      "slug": "reaction-ai-girl-series-ep2",
+      "serie": "AI Girl Series"
+    },
+    {
+      "youtubeId": "HOLWT_aodgE",
+      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.2",
+      "slug": "reaction-fairway-of-love-ep2",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "hO7Js7jag_E",
+      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.3",
+      "slug": "reaction-fairway-of-love-ep3",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "FKfNA3xZtYo",
+      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.5",
+      "slug": "reaction-fairway-of-love-ep5",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "BQrJ_y-Sfkg",
+      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.3",
+      "slug": "reaction-juliet-and-juliet-ep3",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "Z8sbXGcXo6o",
+      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.5",
+      "slug": "reaction-juliet-and-juliet-ep5",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "YgvI2pAsfuY",
+      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.6",
+      "slug": "reaction-juliet-and-juliet-ep6",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "BJyPG2c4hkE",
+      "titulo": "[ENG SUB] จะอะไรเรายอมเธออยู่แล้ว | Behind The Scenes - Juliet & Juliet EP.3",
+      "slug": "bts-juliet-and-juliet-ep3",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "-AYh8Xc7KDQ",
+      "titulo": "[ENG SUB] บอกแฟนเก่าเธอว่าอยากจะมี ปัญหาก็เข้ามาเล้ย! | BTS - Juliet & Juliet EP.4",
+      "slug": "bts-juliet-and-juliet-ep4",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "oAeWkgTZQsA",
+      "titulo": "Behind The Scene EP.2 | WeTV Original l “ข่มขลัง” (Khom Khlang The Series)",
+      "slug": "behind-the-scenes-khom-khlang-ep2",
+      "serie": "Khom Khlang"
+    },
+    {
       "youtubeId": "mqZ5L1XQZ84",
       "titulo": "GrabFood ถูกกว่าชัวร์* 💚 FreenBecky กับ 'Secret Class คลาสว้าวุ่น ของเจ้าหญิงรอมคอม'",
       "slug": "grabfood-freenbecky-secret-class"
