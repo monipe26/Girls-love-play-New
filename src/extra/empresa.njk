@@ -28,7 +28,7 @@ eleventyComputed:
 
   {% for grupo in ep.grupos %}
     {% if grupo.nombre %}<h2 class="extras-serie-titulo">{{ grupo.nombre }}</h2>{% endif %}
-    <div class="grid-tarjetas grid-2">
+    <div class="grid-tarjetas grid-2 extras-grupo-tarjetas{% if grupo.items.length == 1 %} una-tarjeta{% endif %}">
       {% for video in grupo.items %}
         {% include "tarjeta-video.njk" %}
       {% endfor %}

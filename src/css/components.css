@@ -361,10 +361,6 @@ html[data-tema="oscuro"] .btn-modo-oscuro .icono-luna { display: block; }
 .grid-tarjetas.grid-2 {
   grid-template-columns: repeat(2, 1fr);
 }
-/* Extras/productoras: la última tarjeta ocupa ambas columnas si queda sola. */
-.grid-tarjetas.grid-2 > .tarjeta-video-caja:last-child:nth-child(odd) {
-  grid-column: 1 / -1;
-}
 
 /* Tarjeta de serie (estilo Netflix) */
 .tarjeta-serie {
@@ -1317,3 +1313,12 @@ a.tarjeta-ship { text-decoration: none; }
 .productoras-item a.activo .productoras-total,
 .productoras-item a.pulsado .productoras-total { opacity: 0.9; }
 .productoras-vacio { margin: 12px 4px 2px; text-align: center; color: var(--color-texto-sec); font-size: 0.88rem; }
+
+
+/* Extras por productora: evitar huecos al final de grupos con cantidad impar. */
+.extras-grupo-tarjetas > .tarjeta-video-caja:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+.extras-grupo-tarjetas.una-tarjeta > .tarjeta-video-caja {
+  grid-column: 1 / -1;
+}

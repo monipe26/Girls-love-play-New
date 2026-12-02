@@ -1,92 +1,6 @@
 {
   "items": [
     {
-      "youtubeId": "Xho5ygend2I",
-      "titulo": "[Behind The Scenes] ทำความรู้จักแก๊ง TOXXXXXIN✨ | Oxytoxin จุนใจไอดาว EP.1",
-      "slug": "behind-the-scenes-oxytoxin-ep1",
-      "serie": "Oxytoxin"
-    },
-    {
-      "youtubeId": "qh4qlM4hUSU",
-      "titulo": "[Eng Sub] Reaction EP.3 | Love Me To Hurt Me รัก = ร้าย",
-      "slug": "reaction-ep3-love-me-to-hurt-me",
-      "serie": "Love Me To Hurt Me"
-    },
-    {
-      "youtubeId": "ozq9a8QHy5g",
-      "titulo": "Reaction EP.1 | Pls Love รักได้ไหม | 3Plus",
-      "slug": "reaction-ep1-pls-love-3plus",
-      "serie": "Pls Love"
-    },
-    {
-      "youtubeId": "5crhZaO-a1g",
-      "titulo": "REACTION | AI Girl Series จะ Gen จนกว่าจะเจอ EP.2",
-      "slug": "reaction-ai-girl-series-ep2",
-      "serie": "AI Girl Series"
-    },
-    {
-      "youtubeId": "HOLWT_aodgE",
-      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.2",
-      "slug": "reaction-fairway-of-love-ep2",
-      "serie": "Fairway of Love",
-      "empresa": "Northstar"
-    },
-    {
-      "youtubeId": "hO7Js7jag_E",
-      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.3",
-      "slug": "reaction-fairway-of-love-ep3",
-      "serie": "Fairway of Love",
-      "empresa": "Northstar"
-    },
-    {
-      "youtubeId": "FKfNA3xZtYo",
-      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.5",
-      "slug": "reaction-fairway-of-love-ep5",
-      "serie": "Fairway of Love",
-      "empresa": "Northstar"
-    },
-    {
-      "youtubeId": "BQrJ_y-Sfkg",
-      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.3",
-      "slug": "reaction-juliet-and-juliet-ep3",
-      "serie": "Juliet & Juliet",
-      "empresa": "Northstar"
-    },
-    {
-      "youtubeId": "Z8sbXGcXo6o",
-      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.5",
-      "slug": "reaction-juliet-and-juliet-ep5",
-      "serie": "Juliet & Juliet",
-      "empresa": "Northstar"
-    },
-    {
-      "youtubeId": "YgvI2pAsfuY",
-      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.6",
-      "slug": "reaction-juliet-and-juliet-ep6",
-      "serie": "Juliet & Juliet",
-      "empresa": "Northstar"
-    },
-    {
-      "youtubeId": "BJyPG2c4hkE",
-      "titulo": "[ENG SUB] จะอะไรเรายอมเธออยู่แล้ว | Behind The Scenes - Juliet & Juliet EP.3",
-      "slug": "bts-juliet-and-juliet-ep3",
-      "serie": "Juliet & Juliet",
-      "empresa": "Northstar"
-    },
-    {
-      "youtubeId": "-AYh8Xc7KDQ",
-      "titulo": "[ENG SUB] บอกแฟนเก่าเธอว่าอยากจะมี ปัญหาก็เข้ามาเล้ย! | BTS - Juliet & Juliet EP.4",
-      "slug": "bts-juliet-and-juliet-ep4",
-      "serie": "Juliet & Juliet",
-      "empresa": "Northstar"
-    },
-    {
-      "youtubeId": "oAeWkgTZQsA",
-      "titulo": "Behind The Scene EP.2 | WeTV Original l “ข่มขลัง” (Khom Khlang The Series)",
-      "slug": "behind-the-scenes-khom-khlang-ep2",
-      "serie": "Khom Khlang"
-    },
-    {
       "youtubeId": "mqZ5L1XQZ84",
       "titulo": "GrabFood ถูกกว่าชัวร์* 💚 FreenBecky กับ 'Secret Class คลาสว้าวุ่น ของเจ้าหญิงรอมคอม'",
       "slug": "grabfood-freenbecky-secret-class"
@@ -99,12 +13,16 @@
     {
       "youtubeId": "xgJgTTjImPk",
       "titulo": "[Eng Sub] Reaction EP.4 | Pls Love รักได้ไหม | 3Plus",
-      "slug": "eng-sub-reaction-ep4-pls-love-3plus"
+      "slug": "eng-sub-reaction-ep4-pls-love-3plus",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "31NKQsfQtO4",
       "titulo": "[Eng Sub] Reaction EP.5 | Pls Love รักได้ไหม | 3Plus",
-      "slug": "eng-sub-reaction-ep5-pls-love-3plus"
+      "slug": "eng-sub-reaction-ep5-pls-love-3plus",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "hcXATfYxmqQ",
@@ -114,7 +32,9 @@
     {
       "youtubeId": "6NyzLeNgKRQ",
       "titulo": "[Eng Sub] Reaction EP.4 | Love Me To Hurt Me รัก = ร้าย | 3Plus",
-      "slug": "eng-sub-reaction-ep4-love-me-to-hurt-me-3plus"
+      "slug": "eng-sub-reaction-ep4-love-me-to-hurt-me-3plus",
+      "serie": "Love Me To Hurt Me",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "_sfEmJnQIYw",
@@ -154,7 +74,9 @@
     {
       "youtubeId": "A9mQapNg5f4",
       "titulo": "[Behind The Scenes] พี่ๆ TOXXXXXIN สวยด้วย แถมตลกอีก... | Oxytoxin จุนใจไอดาว EP.3",
-      "slug": "behind-the-scenes-oxytoxin-ep3"
+      "slug": "behind-the-scenes-oxytoxin-ep3",
+      "serie": "Oxytoxin จุนใจไอดาว",
+      "empresa": "GMMTV"
     },
     {
       "youtubeId": "srVpZxBJenc",
@@ -178,7 +100,9 @@
     {
       "youtubeId": "eRvUcr34OBo",
       "titulo": "Highlight | รัก=ร้าย Love Me To Hurt Me EP.3 BEHIND THE SCENES | 3Plus",
-      "slug": "highlight-love-me-to-hurt-me-ep3-behind-the-scenes-3plus"
+      "slug": "highlight-love-me-to-hurt-me-ep3-behind-the-scenes-3plus",
+      "serie": "Love Me To Hurt Me",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "wROjEZuiT0k",
@@ -217,7 +141,9 @@
     {
       "youtubeId": "H7r4aeIuyH4",
       "titulo": "Reaction EP.2 | Love Me To Hurt Me รัก = ร้าย",
-      "slug": "reaction-ep2-love-me-to-hurt-me"
+      "slug": "reaction-ep2-love-me-to-hurt-me",
+      "serie": "Love Me To Hurt Me",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "2BKFvVUxagA",
@@ -237,7 +163,9 @@
     {
       "youtubeId": "Wh1WntpFuzg",
       "titulo": "[Behind The Scenes] มีคนโดนแกล้ง😾 | Oxytoxin จุนใจไอดาว EP.2",
-      "slug": "behind-the-scenes-oxytoxin-ep2-someone-got-pranked"
+      "slug": "behind-the-scenes-oxytoxin-ep2-someone-got-pranked",
+      "serie": "Oxytoxin จุนใจไอดาว",
+      "empresa": "GMMTV"
     },
     {
       "youtubeId": "iwtvmV7cM1M",
@@ -256,7 +184,9 @@
     {
       "youtubeId": "MQvRK9JmTD0",
       "titulo": "Behind The Scene Final EP | WeTV Original l “ข่มขลัง” (Khom Khlang The Series)",
-      "slug": "behind-the-scene-final-ep-wetv-original-khom-khlang"
+      "slug": "behind-the-scene-final-ep-wetv-original-khom-khlang",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "UB46aIHB0oQ",
@@ -266,37 +196,51 @@
     {
       "youtubeId": "yKfpSeJ2f4E",
       "titulo": "Highlight | รัก=ร้าย Love Me To Hurt Me EP.2 BEHIND THE SCENES | 3Plus",
-      "slug": "highlight-love-me-to-hurt-me-ep2-behind-the-scenes-3plus"
+      "slug": "highlight-love-me-to-hurt-me-ep2-behind-the-scenes-3plus",
+      "serie": "Love Me To Hurt Me",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "SYHjmNOQZpI",
       "titulo": "เม้าท์มอย!! ไปกับ ว่ายฟ้า-ต้นข้าว-เบนซ์-โยเกิร์ต-แป้ง 5 สาวจาก ซีรีส์ “Oxytoxin จุนใจไอดาว”",
-      "slug": "maotmoi-oxytoxin-waifha-tonkhaw-benz-yogurt-pang"
+      "slug": "maotmoi-oxytoxin-waifha-tonkhaw-benz-yogurt-pang",
+      "serie": "Oxytoxin จุนใจไอดาว",
+      "empresa": "GMMTV"
     },
     {
       "youtubeId": "WRc3l0OLF6I",
       "titulo": "[ENGSUB] Reaction EP.3 | Pls Love รักได้ไหม | 3Plus",
-      "slug": "engsub-reaction-ep3-pls-love-3plus"
+      "slug": "engsub-reaction-ep3-pls-love-3plus",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "v7yrrZ_BVuw",
       "titulo": "[REACCIÓN] Fairway of Love รักออกรอบ EP.7",
-      "slug": "reaccion-fairway-of-love-ep7"
+      "slug": "reaccion-fairway-of-love-ep7",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "FnHPARvMy9s",
       "titulo": "Behind The Scenes | Fairway of Love รักออกรอบ EP.7",
-      "slug": "behind-the-scenes-fairway-of-love-ep7"
+      "slug": "behind-the-scenes-fairway-of-love-ep7",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "0OyxYu4vXAs",
       "titulo": "Detrás de cámaras | Fairway of Love รักออกรอบ EP.8",
-      "slug": "detras-de-camaras-fairway-of-love-ep8"
+      "slug": "detras-de-camaras-fairway-of-love-ep8",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "nBd28w4H-zU",
       "titulo": "[REACCIÓN] Fairway of Love รักออกรอบ EP.8",
-      "slug": "reaccion-fairway-of-love-ep8"
+      "slug": "reaccion-fairway-of-love-ep8",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "Fi1-fYozW7c",
@@ -306,7 +250,9 @@
     {
       "youtubeId": "egj1FLIHagQ",
       "titulo": "Reaction EP.1 | Love Me To Hurt Me รัก = ร้าย",
-      "slug": "reaction-ep1-love-me-to-hurt-me"
+      "slug": "reaction-ep1-love-me-to-hurt-me",
+      "serie": "Love Me To Hurt Me",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "NI7PxiHPnLU",
@@ -326,7 +272,9 @@
     {
       "youtubeId": "hEGJ5cNWnZU",
       "titulo": "[ENGSUB] Reaction EP.2 | Pls Love รักได้ไหม | 3Plus",
-      "slug": "engsub-reaction-ep2-pls-love-3plus"
+      "slug": "engsub-reaction-ep2-pls-love-3plus",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "kMWKjiMpc1o",
@@ -351,7 +299,9 @@
     {
       "youtubeId": "Drs3QDlrbx0",
       "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.6",
-      "slug": "reaction-fairway-of-love-ep6"
+      "slug": "reaction-fairway-of-love-ep6",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "FBlQzj-kIGc",
@@ -371,22 +321,30 @@
     {
       "youtubeId": "37pcAfO3Pdc",
       "titulo": "Highlight | PLS Love รักได้ไหม EP.8 BEHIND THE SCENES | 3Plus",
-      "slug": "highlight-pls-love-ep8-behind-the-scenes-3plus"
+      "slug": "highlight-pls-love-ep8-behind-the-scenes-3plus",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "pz0l5RV3VGE",
       "titulo": "TEASER Special EP | One Last Swing | Fairway of Love รักออกรอบ",
-      "slug": "teaser-special-ep-one-last-swing-fairway-of-love"
+      "slug": "teaser-special-ep-one-last-swing-fairway-of-love",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "-GNbV3wEb78",
       "titulo": "Behind The Scene EP.8 | 🪷 WeTV Original l “ข่มขลัง” (Khom Khlang The Series)",
-      "slug": "behind-the-scene-ep8-wetv-original-khom-khlang-the-series"
+      "slug": "behind-the-scene-ep8-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "BJKH4ibE_cY",
       "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.8",
-      "slug": "eng-sub-reaction-juliet-juliet-ep8"
+      "slug": "eng-sub-reaction-juliet-juliet-ep8",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "NYvsQvtHvbE",
@@ -406,7 +364,9 @@
     {
       "youtubeId": "ZThpmeP-HBM",
       "titulo": "[ENG SUB] ไม่เลิก! ให้ตายยังไงก็ไม่เลิก! | BTS - Juliet & Juliet EP.8",
-      "slug": "eng-sub-bts-juliet-juliet-ep8"
+      "slug": "eng-sub-bts-juliet-juliet-ep8",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "jNIzG0zbtPw",
@@ -416,7 +376,9 @@
     {
       "youtubeId": "JCHuu0O56Fk",
       "titulo": "เก๋ วรรณ์ฐกานต์ Feat. เค ปิยวัฒน์ | “มนต์ขลัง” OST. WeTV Original “ข่มขลัง” (Khom Khlang The Series)",
-      "slug": "mon-khlang-ost-wetv-original-khom-khlang-the-series"
+      "slug": "mon-khlang-ost-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "36cL-HA6ncY",
@@ -451,7 +413,9 @@
     {
       "youtubeId": "rxDZCZWhsm4",
       "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.7",
-      "slug": "eng-sub-reaction-juliet-juliet-ep7"
+      "slug": "eng-sub-reaction-juliet-juliet-ep7",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "7WbgUplUHWE",
@@ -461,12 +425,16 @@
     {
       "youtubeId": "INHE85oyPRE",
       "titulo": "Reaction Pilot |  Love Me To Hurt Me รัก = ร้าย",
-      "slug": "reaction-pilot-love-me-to-hurt-me"
+      "slug": "reaction-pilot-love-me-to-hurt-me",
+      "serie": "Love Me To Hurt Me",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "BeXkj3yklWw",
       "titulo": "คงปุริม มนต์ไชยตระกูล ไม่มีวันความรักกันไม่ได้! | BTS - Juliet & Juliet EP.7",
-      "slug": "bts-juliet-juliet-ep7"
+      "slug": "bts-juliet-juliet-ep7",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "PMrsAVfgV1w",
@@ -506,7 +474,9 @@
     {
       "youtubeId": "5GlgMEKswLU",
       "titulo": "Behind The Scenes EP.6 WeTV Original Khom Khlang The Series",
-      "slug": "behind-the-scenes-ep6-wetv-original-khom-khlang-the-series"
+      "slug": "behind-the-scenes-ep6-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "B6HSbCrzAbU",
@@ -516,7 +486,9 @@
     {
       "youtubeId": "Mt92yXmr7-8",
       "titulo": "Behind The Scenes EP.6 Juliet & Juliet",
-      "slug": "behind-the-scenes-ep6-juliet-and-juliet"
+      "slug": "behind-the-scenes-ep6-juliet-and-juliet",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "Vh7ljN0ZRWQ",
@@ -526,7 +498,9 @@
     {
       "youtubeId": "olfb9cAo9hk",
       "titulo": "Khom Khlang Thai GL Series BintPui Reveal Their Chemistry, Love Scenes & Supernatural",
-      "slug": "khom-khlang-bintpui-chemistry-love-scenes-supernatural"
+      "slug": "khom-khlang-bintpui-chemistry-love-scenes-supernatural",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "4P39UryyH2w",
@@ -556,7 +530,9 @@
     {
       "youtubeId": "3fOviGoLQsk",
       "titulo": "Reaction Fairway of Love EP.4",
-      "slug": "reaction-fairway-of-love-ep4"
+      "slug": "reaction-fairway-of-love-ep4",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "OIobkTr4J88",
@@ -576,7 +552,9 @@
     {
       "youtubeId": "EcSBCCy84cw",
       "titulo": "Behind The Scenes EP.5 WeTV Original Khom Khlang The Series",
-      "slug": "behind-the-scenes-ep5-wetv-original-khom-khlang-the-series"
+      "slug": "behind-the-scenes-ep5-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "nrl3KEas2qg",
@@ -591,7 +569,9 @@
     {
       "youtubeId": "32enQRyEKwg",
       "titulo": "Behind The Scenes EP.5 Juliet & Juliet",
-      "slug": "behind-the-scenes-ep5-juliet-and-juliet"
+      "slug": "behind-the-scenes-ep5-juliet-and-juliet",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "Vfg0Etzoc1I",
@@ -621,7 +601,9 @@
     {
       "youtubeId": "HI8etqRK7e8",
       "titulo": "Reaction EP.4 WeTV Original Khom Khlang The Series",
-      "slug": "reaction-ep4-wetv-original-khom-khlang-the-series"
+      "slug": "reaction-ep4-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "oQger_2QA3A",
@@ -631,7 +613,9 @@
     {
       "youtubeId": "JWff4a0rEkY",
       "titulo": "Reaction Juliet Juliet Ep4",
-      "slug": "reaction-juliet-juliet-ep4"
+      "slug": "reaction-juliet-juliet-ep4",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "f_UPDd7xU5c",
@@ -661,12 +645,16 @@
     {
       "youtubeId": "iJO2DAQLY1k",
       "titulo": "Reaction Ep3 Wetv Original Khom Khlang The Series",
-      "slug": "reaction-ep-3-wetv-original-khom-khlang-the-series"
+      "slug": "reaction-ep-3-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "zAdXF63-F5I",
       "titulo": "Behind The Scene Ep4 Wetv Original Khom Khlang The Series",
-      "slug": "behind-the-scene-ep-4-wetv-original-khom-khlang-the-series"
+      "slug": "behind-the-scene-ep-4-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "sFxSPvkChJs",
@@ -676,7 +664,9 @@
     {
       "youtubeId": "AGayslXuujI",
       "titulo": "Highlight Pls Love Ep3 Behind The Scenes",
-      "slug": "highlight-pls-love-ep3-behind-the-scenes"
+      "slug": "highlight-pls-love-ep3-behind-the-scenes",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "wO__XKi_eFI",
@@ -686,7 +676,9 @@
     {
       "youtubeId": "TXhT4Zx-zLU",
       "titulo": "Behind The Scene Ep 3 Wetv Original Khom Khlang The Series",
-      "slug": "behind-the-scene-ep-3-wetv-original-khom-khlang-the-series"
+      "slug": "behind-the-scene-ep-3-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "KUqwQ6qwTN4",
@@ -706,7 +698,9 @@
     {
       "youtubeId": "F1OiONM4erk",
       "titulo": "Reaction Ep 2 Puynoon Bint Wetv Original Khom Khlang The Series",
-      "slug": "reaction-ep-2-puynoon-bint-wetv-original-khom-khlang-the-series"
+      "slug": "reaction-ep-2-puynoon-bint-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "I1kpVGur8rM",
@@ -731,12 +725,16 @@
     {
       "youtubeId": "plkUZvfOhdA",
       "titulo": "Reaction Juliet Juliet Ep 2",
-      "slug": "reaction-juliet-juliet-ep-2"
+      "slug": "reaction-juliet-juliet-ep-2",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "flKr1EpaHjw",
       "titulo": "Eng Sub Pls Love Rak Dai Mai Special 3plus",
-      "slug": "eng-sub-pls-love-rak-dai-mai-special-3plus"
+      "slug": "eng-sub-pls-love-rak-dai-mai-special-3plus",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "cgfsh37wSgI",
@@ -746,7 +744,9 @@
     {
       "youtubeId": "EaEv8uHBPxc",
       "titulo": "สารภาพรักทั้งน้ำตา Behind The Scenes Juliet Juliet Ep 2",
-      "slug": "behind-the-scenes-juliet-juliet-ep-2"
+      "slug": "behind-the-scenes-juliet-juliet-ep-2",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "oDVQht6nPpM",
@@ -776,12 +776,16 @@
     {
       "youtubeId": "G2vS144s6fo",
       "titulo": "Behind The Scene Ep 1 Wetv Original Khom Khlang The Series",
-      "slug": "behind-the-scene-ep-1-wetv-original-khom-khlang-the-series"
+      "slug": "behind-the-scene-ep-1-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "dSoWWzgwHwc",
       "titulo": "Puinoon Bint Talk Khom Khlang Chemistry Becoming Peem Bulan",
-      "slug": "puinoon-bint-talk-khom-khlang-chemistry-becoming-peem-bulan"
+      "slug": "puinoon-bint-talk-khom-khlang-chemistry-becoming-peem-bulan",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "SnTKEhlYUAw",
@@ -796,22 +800,30 @@
     {
       "youtubeId": "YBG5WAbkj4Y",
       "titulo": "Highlight Pls Love Rak Dai Mai Ep 1 Behind The Scenes",
-      "slug": "highlight-pls-love-rak-dai-mai-ep-1-behind-the-scenes"
+      "slug": "highlight-pls-love-rak-dai-mai-ep-1-behind-the-scenes",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "urmC262VpvY",
       "titulo": "Interview Wetv Original Khom Khlang The Series",
-      "slug": "interview-wetv-original-khom-khlang-the-series"
+      "slug": "interview-wetv-original-khom-khlang-the-series",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "MKIfZURMqyA",
       "titulo": "Reaction Juliet Juliet Ep1",
-      "slug": "reaction-juliet-juliet-ep1"
+      "slug": "reaction-juliet-juliet-ep1",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "1OFNRFVBsSg",
       "titulo": "Poet Term Ma Kor Mee Kon Mai Chop Na Kan Saeo Behind The Scenes Juliet Juliet Ep 1",
-      "slug": "poet-term-ma-kor-mee-kon-mai-chop-na-kan-saeo-behind-the-scenes-juliet-juliet-ep-1"
+      "slug": "poet-term-ma-kor-mee-kon-mai-chop-na-kan-saeo-behind-the-scenes-juliet-juliet-ep-1",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "qg_a3JqycHs",
@@ -821,7 +833,9 @@
     {
       "youtubeId": "LHFn434P-Xs",
       "titulo": "Live Khom Khlang Grand Premiere",
-      "slug": "live-khom-khlang-grand-premiere"
+      "slug": "live-khom-khlang-grand-premiere",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     },
     {
       "youtubeId": "zRpzr9fJTJ8",
@@ -841,7 +855,9 @@
     {
       "youtubeId": "S1JryS8ErWc",
       "titulo": "Juliet And Juliet Documentary Girl Love",
-      "slug": "juliet-and-juliet-documentary-girl-love"
+      "slug": "juliet-and-juliet-documentary-girl-love",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "rDypghMmcsU",
@@ -866,7 +882,9 @@
     {
       "youtubeId": "hS7z8PCcYqM",
       "titulo": "Fairway Of Love Rak Ok Rop Road To Fairway Ep 0",
-      "slug": "fairway-of-love-rak-ok-rop-road-to-fairway-ep-0"
+      "slug": "fairway-of-love-rak-ok-rop-road-to-fairway-ep-0",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
     },
     {
       "youtubeId": "qD-4ChD-Xyg",
@@ -941,7 +959,9 @@
     {
       "youtubeId": "53HVUoHsMaY",
       "titulo": "Reaction Ai Girl Series Gen Ep 7 Final Episode",
-      "slug": "reaction-ai-girl-series-gen-ep-7-final-episode"
+      "slug": "reaction-ai-girl-series-gen-ep-7-final-episode",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
     },
     {
       "youtubeId": "ba8fJNbmYNw",
@@ -951,7 +971,9 @@
     {
       "youtubeId": "uKmOVlSxyRE",
       "titulo": "Ai Girl Series Gen Jon Kwa Ja Ep7 Final Episode",
-      "slug": "ai-girl-series-gen-jon-kwa-ja-ep7-final-episode"
+      "slug": "ai-girl-series-gen-jon-kwa-ja-ep7-final-episode",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
     },
     {
       "youtubeId": "kTUpmkD0EeM",
@@ -976,7 +998,9 @@
     {
       "youtubeId": "BdAL3xjirKQ",
       "titulo": "Reaction Ai Girl Series Ja Gen Jon Kwara Jae Ep6",
-      "slug": "reaction-ai-girl-series-ja-gen-jon-kwara-jae-ep6"
+      "slug": "reaction-ai-girl-series-ja-gen-jon-kwara-jae-ep6",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
     },
     {
       "youtubeId": "8Ivj7jgdqw0",
@@ -986,7 +1010,9 @@
     {
       "youtubeId": "zVqLjPuL1B0",
       "titulo": "Ai Girl Series จะ Gen จนกว่าจะเจอ Ep 6",
-      "slug": "ai-girl-series-gen-ep-6"
+      "slug": "ai-girl-series-gen-ep-6",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
     },
     {
       "youtubeId": "mxXYLgdx8F8",
@@ -1031,7 +1057,9 @@
     {
       "youtubeId": "8s4rK2wJYmE",
       "titulo": "Reaction Ai Girl Series Ep 5",
-      "slug": "reaction-ai-girl-series-ep-5"
+      "slug": "reaction-ai-girl-series-ep-5",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
     },
     {
       "youtubeId": "-Fu__WipkeA",
@@ -1066,12 +1094,16 @@
     {
       "youtubeId": "AVS4Zd5thtw",
       "titulo": "Reaction Teaser Pls Love Rak Dai Mai",
-      "slug": "reaction-teaser-pls-love-rak-dai-mai"
+      "slug": "reaction-teaser-pls-love-rak-dai-mai",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
     },
     {
       "youtubeId": "hUk_HaHT3DI",
       "titulo": "Reaction Ai Girl Series Ep 4",
-      "slug": "reaction-ai-girl-series-ep-4"
+      "slug": "reaction-ai-girl-series-ep-4",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
     },
     {
       "youtubeId": "F_NeNtIDtfU",
@@ -1086,7 +1118,9 @@
     {
       "youtubeId": "J5UCy8XhEsI",
       "titulo": "Reaction Ai Girl Series Gen Ep 3",
-      "slug": "reaction-ai-girl-series-gen-ep-3"
+      "slug": "reaction-ai-girl-series-gen-ep-3",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
     },
     {
       "youtubeId": "BLpKhi-3KlY",
@@ -1101,7 +1135,9 @@
     {
       "youtubeId": "kOps0IATjL8",
       "titulo": "Reaction Ai Girl Series Gen Until Ep 1",
-      "slug": "reaction-ai-girl-series-gen-until-ep-1"
+      "slug": "reaction-ai-girl-series-gen-until-ep-1",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
     },
     {
       "youtubeId": "wCgA02mkfNw",
@@ -1137,6 +1173,97 @@
       "youtubeId": "EXcIJ-tebDI",
       "titulo": "Milk Namtan Emi View June Jan Pahn Kapook Lets Go Blush Blossom D2",
       "slug": "milk-namtan-emi-view-june-jan-pahn-kapook-lets-go-blush-blossom-d2"
+    },
+    {
+      "youtubeId": "Xho5ygend2I",
+      "titulo": "[Behind The Scenes] ทำความรู้จักแก๊ง TOXXXXXIN✨ | Oxytoxin จุนใจไอดาว EP.1",
+      "slug": "behind-the-scenes-oxytoxin-ep1",
+      "serie": "Oxytoxin จุนใจไอดาว",
+      "empresa": "GMMTV"
+    },
+    {
+      "youtubeId": "qh4qlM4hUSU",
+      "titulo": "[Eng Sub] Reaction EP.3 | Love Me To Hurt Me รัก = ร้าย",
+      "slug": "reaction-ep3-love-me-to-hurt-me",
+      "serie": "Love Me To Hurt Me",
+      "empresa": "3Plus"
+    },
+    {
+      "youtubeId": "ozq9a8QHy5g",
+      "titulo": "Reaction EP.1 | Pls Love รักได้ไหม | 3Plus",
+      "slug": "reaction-ep1-pls-love-3plus",
+      "serie": "Pls Love รักได้ไหม",
+      "empresa": "3Plus"
+    },
+    {
+      "youtubeId": "5crhZaO-a1g",
+      "titulo": "[REACTION] AI Girl Series จะ Gen จนกว่าจะเจอ EP.2",
+      "slug": "reaction-ai-girl-series-ep2",
+      "serie": "AI Girl Series",
+      "empresa": "Kongthup's Channel"
+    },
+    {
+      "youtubeId": "HOLWT_aodgE",
+      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.2",
+      "slug": "reaction-fairway-of-love-ep2",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "hO7Js7jag_E",
+      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.3",
+      "slug": "reaction-fairway-of-love-ep3",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "FKfNA3xZtYo",
+      "titulo": "[REACTION] Fairway of Love รักออกรอบ EP.5",
+      "slug": "reaction-fairway-of-love-ep5",
+      "serie": "Fairway of Love",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "BQrJ_y-Sfkg",
+      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.3",
+      "slug": "reaction-juliet-juliet-ep3",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "Z8sbXGcXo6o",
+      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.5",
+      "slug": "reaction-juliet-juliet-ep5",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "YgvI2pAsfuY",
+      "titulo": "[ENG SUB] Reaction - Juliet & Juliet | EP.6",
+      "slug": "reaction-juliet-juliet-ep6",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "BJyPG2c4hkE",
+      "titulo": "[ENG SUB] จะอะไรเรายอมเธออยู่แล้ว | Behind The Scenes - Juliet & Juliet EP.3",
+      "slug": "bts-juliet-juliet-ep3",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "-AYh8Xc7KDQ",
+      "titulo": "[ENG SUB] บอกแฟนเก่าเธอว่าอยากจะมี ปัญหาก็เข้ามาเล้ย! | BTS - Juliet & Juliet EP.4",
+      "slug": "bts-juliet-juliet-ep4",
+      "serie": "Juliet & Juliet",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "oAeWkgTZQsA",
+      "titulo": "Behind The Scene EP.2 | WeTV Original l “ข่มขลัง” (Khom Khlang The Series)",
+      "slug": "behind-the-scene-khom-khlang-ep2",
+      "serie": "Khom Khlang The Series",
+      "empresa": "WeTV"
     }
   ]
 }
