@@ -1,3 +1,5 @@
 // Las actrices se editan desde el panel (src/_data/cms/actrices.json).
-// Este archivo las entrega al sitio con el mismo nombre de siempre: actricesGl.
-module.exports = require("./cms/actrices.json").items;
+// Se entregan ordenadas alfabéticamente para la portada de Actrices GL.
+module.exports = (require("./cms/actrices.json").items || [])
+  .slice()
+  .sort((a, b) => String(a.nombre || "").localeCompare(String(b.nombre || ""), "es", { sensitivity: "base" }));
