@@ -539,6 +539,7 @@ collections:
                 hint: "Ejemplo: entrevista-lina-mew → girlsloveplay.com/extra/entrevista-lina-mew/. ⚠️ Si lo cambiás en un video ya publicado, cambia su dirección web: avisame para agregar la redirección."
               - { label: "Descripción propia (recomendado para SEO)", name: descripcion, widget: text, required: false, hint: "Un texto tuyo sobre el video (2 o 3 renglones o más). Es lo que hace que su página pueda aparecer en Google: sin texto propio la página existe pero no se indexa." }
               - { label: "📌 Fijar primero (siempre arriba de todo)", name: fijo, widget: boolean, default: false, required: false, hint: "Si lo activás, este video queda siempre primero en Extras, aunque agregues otros nuevos arriba." }
+              - { label: "⭐ Mostrar en Destacados", name: destacado, widget: boolean, default: false, required: false, hint: "Activá esta opción para que el video aparezca en la sección Destacados de la página principal de Extras. Podés elegir varios." }
               - { label: "Canal o usuario de YouTube (opcional)", name: canal, widget: string, required: false, hint: "Dejalo VACÍO: el sitio toma solo el canal o usuario real del video desde YouTube y lo muestra junto al título. Completalo solo si querés un nombre distinto." }
               - label: "Empresa (opcional)"
                 name: empresa
@@ -550,7 +551,7 @@ collections:
                 value_field: "empresas.*.nombre"
                 required: false
                 hint: "Dejalo VACÍO: el sitio detecta la empresa solo por el canal de YouTube. Elegila acá solo si querés forzar este video en un botón puntual. Las empresas se editan en Extras > Empresas."
-              - { label: "Serie relacionada (opcional)", name: serie, widget: string, required: false, hint: "Escribí el mismo nombre en todos los videos que pertenezcan a la misma serie. Ejemplo: Love On Hire. No pongas aquí el nombre de la productora." }
+              - { label: "Serie relacionada (opcional)", name: serie, widget: string, required: false, hint: "Escribí exactamente el mismo nombre en todos los videos de una serie para que queden agrupados dentro de su productora. Ejemplo: Love On Hire. No pongas aquí el nombre de la productora. Si lo dejás vacío, el video seguirá visible en ‘Videos sin serie asignada’." }
               - { label: "Título para Google (SEO)", name: seoTitle, widget: string, required: false, hint: "Opcional. Es el título azul de Google. Si lo dejás vacío se usa el título del video + el nombre del sitio." }
               - { label: "Descripción para Google (SEO)", name: seoDescription, widget: text, required: false, hint: "Opcional. 120 a 155 caracteres. Si la dejás vacía se usa el comienzo del texto de la página." }
               - { label: "Imagen para compartir en redes", name: ogImage, widget: image, required: false, choose_url: false, hint: "Opcional. Ideal 1200×630. Si la dejás vacía se usa la miniatura del video de YouTube." }
