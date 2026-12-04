@@ -1,6 +1,26 @@
 {
   "items": [
     {
+      "nombre": "Bint Sireethorn Leearamwat",
+      "slug": "bint-sireethorn-leearamwat-gl-actriz",
+      "nombreOriginal": "บิ๊นท์ สิรีธร ลีห์อร่ามวัฒน์",
+      "apodo": "BINTPUINOON",
+      "foto": "/assets/images/actrices/bint-sireethorn-leearamwat.webp",
+      "nacimiento": "1993-12-04",
+      "nacionalidad": "Tailandesa",
+      "series": [
+        {
+          "titulo": "Khom Khlang",
+          "anio": "2026"
+        },
+        {
+          "titulo": "Khom Khlang 2",
+          "anio": "2027"
+        }
+      ],
+      "instagram": "https://www.instagram.com/bintsireethorn/"
+    },
+    {
       "nombre": "Alisa Khemnak",
       "slug": "alisa-khemnak-gl-actriz",
       "nombreOriginal": "อลิสา เขมนาค",
