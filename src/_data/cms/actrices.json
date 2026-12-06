@@ -2338,6 +2338,49 @@
         }
       ],
       "instagram": "https://www.instagram.com/natty_ntm"
+    },
+    {
+      "nombre": "Gina Yeena Salas",
+      "slug": "gina-yeena-salas-gl-actriz",
+      "nombreOriginal": "จีน่า ญีนา ซาลาส",
+      "apodo": "GinaPitcha",
+      "foto": "/assets/images/actrices/gina-yeena-salas.webp",
+      "nacimiento": "2000-01-05",
+      "nacionalidad": "Tailandesa",
+      "series": [
+        {
+          "titulo": "Pls Love",
+          "anio": "2026"
+        },
+        {
+          "titulo": "My Sugar Lady",
+          "anio": "Próximamente"
+        }
+      ],
+      "instagram": "https://www.instagram.com/yeenasalas/"
+    },
+    {
+      "nombre": "Yoko Apasra Lertprasert",
+      "slug": "yoko-apasra-lertprasert-gl-actriz",
+      "nombreOriginal": "โยโกะ อาภัสรา เลิศประเสริฐ",
+      "foto": "/assets/images/actrices/yoko-apasra-lertprasert.webp",
+      "nacimiento": "2001-07-19",
+      "nacionalidad": "Tailandesa",
+      "series": [
+        {
+          "titulo": "Blank",
+          "anio": "2024"
+        },
+        {
+          "titulo": "Blank Season 2",
+          "anio": "2024"
+        },
+        {
+          "titulo": "Reverse 4 You",
+          "anio": "2024"
+        }
+      ],
+      "instagram": "https://www.instagram.com/yoko/"
     }
   ]
 }

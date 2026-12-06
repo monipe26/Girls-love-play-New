@@ -1,6 +1,60 @@
 {
   "items": [
     {
+      "youtubeId": "1SJTaaI9OHs",
+      "titulo": "Mind นัดมา EP.6 | Mind นัดมา MOVE",
+      "slug": "mind-nad-ma-ep6-move",
+      "serie": "Mind นัดมา"
+    },
+    {
+      "youtubeId": "7eaWUlfZxOQ",
+      "titulo": "REACT #OxytoxinSeriesEP1 | แค่เริ่มต้นตัวแม่แก๊ง TOXXXXXIN ยังเริ่ดขนาดนี้",
+      "slug": "react-oxytoxin-series-ep1",
+      "serie": "Oxytoxin จุนใจไอดาว"
+    },
+    {
+      "youtubeId": "2zbQ2sU_3uc",
+      "titulo": "REACT #OxytoxinSeriesEP3 | ก็ต้องเลือกพี่ๆ TOXXXXXIN NO.3 กันแล้วมั้ยคะ",
+      "slug": "react-oxytoxin-series-ep3",
+      "serie": "Oxytoxin จุนใจไอดาว"
+    },
+    {
+      "youtubeId": "1fLX3cSx4ro",
+      "titulo": "REACT #OxytoxinSeriesEP4 | แล้วใครมันจะแซ่บได้เท่าตัวแม่แก๊ง TOXXXXXIN ล่ะคะ",
+      "slug": "react-oxytoxin-series-ep4",
+      "serie": "Oxytoxin จุนใจไอดาว"
+    },
+    {
+      "youtubeId": "gl_3mhKGQiE",
+      "titulo": "[Behind The Scenes] The Original of TOXXIN | Oxytoxin จุนใจไอดาว EP.4",
+      "slug": "behind-the-scenes-oxytoxin-ep4",
+      "serie": "Oxytoxin จุนใจไอดาว"
+    },
+    {
+      "youtubeId": "h62gzeEb35A",
+      "titulo": "[Behind The Scenes] พี่เท่หรือไม่! | Oxytoxin จุนใจไอดาว EP.5",
+      "slug": "behind-the-scenes-oxytoxin-ep5",
+      "serie": "Oxytoxin จุนใจไอดาว"
+    },
+    {
+      "youtubeId": "SV0237uEqys",
+      "titulo": "[Eng Sub] Reaction EP.5 | Love Me To Hurt Me รัก = ร้าย | 3Plus",
+      "slug": "reaction-ep5-love-me-to-hurt-me-3plus",
+      "serie": "Love Me To Hurt Me"
+    },
+    {
+      "youtubeId": "C_YOexcrB6A",
+      "titulo": "[VLOG] LOVE TRAP กับดักร้อยกะรัต | FITTING DAY",
+      "slug": "love-trap-fitting-day-vlog",
+      "serie": "LOVE TRAP"
+    },
+    {
+      "youtubeId": "9pFZNKJMujY",
+      "titulo": "[Behind The Scenes] | Love On Hire | รับจ้างเลิกรัก | EP.8",
+      "slug": "behind-the-scenes-love-on-hire-ep8",
+      "serie": "Love On Hire"
+    },
+    {
       "youtubeId": "QrsMQHdqbSY",
       "slug": "extra-QrsMQHdqbSY"
     },
