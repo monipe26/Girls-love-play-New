@@ -64,6 +64,20 @@
         "change2561",
         "change 2561"
       ]
+    },
+    {
+      "nombre": "FRT Entertainment",
+      "canales": [
+        "frt entertainment",
+        "frt"
+      ]
+    },
+    {
+      "nombre": "MFlow Entertainment",
+      "canales": [
+        "mflow entertainment",
+        "mflow"
+      ]
     }
   ]
 }

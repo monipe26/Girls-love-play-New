@@ -1,22 +1,45 @@
 {
   "items": [
     {
+      "youtubeId": "_2KhHHqO7KM",
+      "titulo": "คลิปบรรยากาศงาน THIRD PERSON FINAL EPISODE | GARN & MIMIE",
+      "slug": "third-person-final-episode-garn-mimie",
+      "serie": "Third Person",
+      "empresa": "Northstar"
+    },
+    {
+      "youtubeId": "hyjR_WoArfs",
+      "titulo": "Behind the scenes My Boxing Baby นักมวยตัวร้ายกับเจ้านายสุดแซ่บ",
+      "slug": "behind-the-scenes-my-boxing-baby",
+      "serie": "My Boxing Baby",
+      "empresa": "MFlow Entertainment"
+    },
+    {
+      "youtubeId": "v-fDt2BAsxU",
+      "titulo": "[ENG-CC] เรื่องไหนคือเรื่องจริง แทน x หยู่ยู้",
+      "slug": "eng-cc-rueng-nai-kue-rueng-jing-tan-yuyu",
+      "serie": "Love Me To Hurt Me",
+      "empresa": "3Plus"
+    },
+    {
       "youtubeId": "1SJTaaI9OHs",
       "titulo": "Mind นัดมา EP.6 | Mind นัดมา MOVE",
       "slug": "mind-nad-ma-ep6-move",
       "serie": "Mind นัดมา"
     },
     {
-      "youtubeId": "gl_3mhKGQiE",
-      "titulo": "[Behind The Scenes] The Original of TOXXIN | Oxytoxin จุนใจไอดาว EP.4",
-      "slug": "behind-the-scenes-oxytoxin-ep4",
-      "serie": "Oxytoxin จุนใจไอดาว"
-    },
-    {
       "youtubeId": "h62gzeEb35A",
       "titulo": "[Behind The Scenes] พี่เท่หรือไม่! | Oxytoxin จุนใจไอดาว EP.5",
       "slug": "behind-the-scenes-oxytoxin-ep5",
-      "serie": "Oxytoxin จุนใจไอดาว"
+      "serie": "Oxytoxin จุนใจไอดาว",
+      "ordenSerie": 4
+    },
+    {
+      "youtubeId": "gl_3mhKGQiE",
+      "titulo": "[Behind The Scenes] The Original of TOXXIN | Oxytoxin จุนใจไอดาว EP.4",
+      "slug": "behind-the-scenes-oxytoxin-ep4",
+      "serie": "Oxytoxin จุนใจไอดาว",
+      "ordenSerie": 5
     },
     {
       "youtubeId": "SV0237uEqys",
@@ -131,7 +154,9 @@
     {
       "youtubeId": "KX6eu442GaQ",
       "titulo": "MV \"Game for Two\" กับหญิงออม | OST. BUY MY BOSS (ENG SUB)",
-      "slug": "mv-game-for-two-buy-my-boss-ost"
+      "slug": "mv-game-for-two-buy-my-boss-ost",
+      "empresa": "FRT Entertainment",
+      "serie": "Buy My Boss"
     },
     {
       "youtubeId": "8TmDSPzMAWM",
