@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "titulo": "Land For Love",
+      "slug": "land-for-love",
+      "portada": "/assets/images/series/land-for-love.webp",
+      "videos": [
+        "25AI-lxmF5U"
+      ],
+      "sinopsis": "Un romance marcado por la urgencia, una negociación por un terreno y una conexión inesperada entre dos protagonistas."
+    },
+    {
       "titulo": "Buy My Boss",
       "slug": "buy-my-boss",
       "anio": 2026,
