@@ -8,8 +8,8 @@ pagination:
 permalink: "/series-gl/{{ (serie.slug or serie.titulo) | slugify }}/"
 eleventyExcludeFromCollections: true
 eleventyComputed:
-  title: "{{ serie.titulo }} ({{ serie.anio }})"
-  description: "{{ serie.titulo }} ({{ serie.anio }}): {{ serie.sinopsis | truncar(140) }}"
+  title: "{{ serie.titulo }}{% if serie.anio %} ({{ serie.anio }}){% endif %}"
+  description: "{{ serie.titulo }}{% if serie.anio %} ({{ serie.anio }}){% endif %}: {{ serie.sinopsis | truncar(140) }}"
   imagen: "{{ serie.portada }}"
 ---
 {% if serie.playlist %}{% set srcInicial = "videoseries?list=" + serie.playlist %}
@@ -17,7 +17,7 @@ eleventyComputed:
 {% else %}{% set srcInicial = serie.youtubeId %}{% endif %}
 {% set _videos = serie.videos or ([serie.youtubeId] if serie.youtubeId else []) %}
 <section class="seccion seccion-series-tv">
-  <h1>📺 {{ serie.titulo }} <span class="ficha-anio">({{ serie.anio }})</span></h1>
+  <h1>📺 {{ serie.titulo }}{% if serie.anio %} <span class="ficha-anio">({{ serie.anio }})</span>{% endif %}</h1>
   {% if serie.genero %}<p class="seccion-sub seccion-sub-reproductor">{{ serie.genero }}</p>{% endif %}
 
   <section class="reproductor-principal" data-reproductor-series-tv data-autoplay aria-label="Reproductor de {{ serie.titulo }}">
@@ -25,7 +25,7 @@ eleventyComputed:
       <iframe src="https://www.youtube.com/embed/{{ srcInicial }}{{ "&" if "?" in srcInicial else "?" }}playsinline=1" title="{{ serie.titulo }}" allow="autoplay; fullscreen" allowfullscreen></iframe>
     </div>
 
-    <p class="reproductor-titulo">Reproduciendo ahora: {{ serie.titulo }} ({{ serie.anio }})</p>
+    <p class="reproductor-titulo">Reproduciendo ahora: {{ serie.titulo }}{% if serie.anio %} ({{ serie.anio }}){% endif %}</p>
 
     <div class="reproductor-nav" data-nav-series-tv>
       <button type="button" class="btn-nav-episodio" data-nav="prev" disabled>‹ <span class="txt-largo">Episodio </span>anterior</button>
@@ -39,7 +39,7 @@ eleventyComputed:
   </section>
 
   {# Dato interno que lee el reproductor (player.js). No se ve en pantalla. #}
-  <div class="tarjeta-serie-tv activo" style="display:none" data-videos="{{ _videos | join(',') }}" data-playlist="{{ serie.playlist or '' }}" data-titulo="{{ serie.titulo }} ({{ serie.anio }})" data-sinopsis="{{ serie.sinopsis }}"></div>
+  <div class="tarjeta-serie-tv activo" style="display:none" data-videos="{{ _videos | join(',') }}" data-playlist="{{ serie.playlist or '' }}" data-titulo="{{ serie.titulo }}{% if serie.anio %} ({{ serie.anio }}){% endif %}" data-sinopsis="{{ serie.sinopsis }}"></div>
 
   <p class="articulo-volver">
     <a href="/series-gl/" class="btn-primario">📺 Ver todas las series</a>

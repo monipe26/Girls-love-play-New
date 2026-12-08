@@ -129,7 +129,7 @@
     "description": _s.sinopsis,
     "image": (_s.portada | absoluteUrl),
     "genre": _s.genero,
-    "startDate": _s.anio | string,
+    "startDate": (_s.anio or "") | string,
     "inLanguage": "es",
     "url": _url,
     "publisher": _org
