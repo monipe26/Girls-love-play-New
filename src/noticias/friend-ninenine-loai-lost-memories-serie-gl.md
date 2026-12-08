@@ -20,5 +20,7 @@ Pero LOAI no será el único proyecto que las reunirá. La productora Tri Creati
 
 Con dos producciones en el horizonte, Friend y NineNine comienzan una nueva etapa como pareja protagónica dentro del Girls Love. Mientras tanto, el video de *LOAI - Lost Memories* ya se encuentra disponible en Instagram para quienes quieran conocer un adelanto de esta nueva propuesta.
 
-<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfPGa7ETms8/" data-instgrm-version="14" style="background:#FFF; border:0; margin: 1px auto; max-width:540px; width:calc(100% - 2px);"></blockquote>
+<div style="width:100%; display:flex; justify-content:center; align-items:center; margin:24px auto;">
+  <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/DfPGa7ETms8/" data-instgrm-version="14" style="background:#FFF; border:0; margin:0 auto !important; max-width:540px; width:100%;"></blockquote>
+</div>
 <script async src="https://www.instagram.com/embed.js"></script>
