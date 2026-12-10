@@ -431,6 +431,7 @@ collections:
             add_to_top: true
             fields:
               - { label: "Título", name: titulo, widget: string }
+              - { label: "Ocultar temporalmente", name: oculta, widget: boolean, required: false, default: false, hint: "Activado = la serie no aparece en la sección Series ni genera su ficha pública. No se elimina; desactivalo cuando estén cargados los episodios." }
               - label: "Slug (dirección web)"
                 name: slug
                 widget: string
