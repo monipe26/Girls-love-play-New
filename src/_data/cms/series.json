@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "titulo": "My Boss I Love You",
+      "slug": "my-boss-i-love-you",
+      "anio": 2026,
+      "genero": "Romance",
+      "portada": "/assets/images/series/my-boss-i-love-you.webp",
+      "videos": [
+        "UHXe3e4qOMU",
+        "o9nUHllQBkk",
+        "LEyV_SKv3A4",
+        "eBdtp4mfZOA"
+      ],
+      "sinopsis": "Chama, una exitosa empresaria del mundo de la importación y exportación,\nqueda cautivada por Nilmookda, una joven recién graduada que llega a su\nempresa en busca de trabajo. Convencida de que ha encontrado el amor a primera\nvista, Chama decide conquistarla con flores y regalos. Sin embargo, sus\nrománticos intentos provocan una reacción inesperada que pondrá a prueba su\nconfianza y cambiará el rumbo de este acercamiento."
+    },
+    {
       "titulo": "Land For Love",
       "slug": "land-for-love",
       "portada": "/assets/images/series/land-for-love.webp",

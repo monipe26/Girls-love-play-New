@@ -2317,6 +2317,21 @@
       "shipSlug": "waifhatonkhaw-gl-ship"
     },
     {
+      "nombre": "Natt Nattamon Chokejindachai",
+      "slug": "natt-nattamon-chokejindachai-gl-actriz",
+      "nombreOriginal": "นัท นัทธมน โชคจินดาชัย",
+      "nacimiento": "1995-12-11",
+      "nacionalidad": "Tailandesa",
+      "foto": "/assets/images/actrices/natt-nattamon-chokejindachai.webp",
+      "series": [
+        {
+          "titulo": "Reverse with Me",
+          "anio": "2025"
+        }
+      ],
+      "instagram": "https://www.instagram.com/nkwww/"
+    },
+    {
       "nombre": "Natty Natthamon Jantraviphart",
       "slug": "natty-natthamon-jantraviphart-gl-actriz",
       "nombreOriginal": "นัทตี้ ณฐมน จันทราวิภาต",
