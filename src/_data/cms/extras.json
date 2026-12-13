@@ -1,6 +1,53 @@
 {
   "items": [
     {
+      "youtubeId": "VCIm420GKW8",
+      "titulo": "Mind นัดมา EP.7 | Mind นัดมา RECAP",
+      "slug": "mind-nad-ma-ep7-recap",
+      "serie": "Mind นัดมา"
+    },
+    {
+      "youtubeId": "_xoEvfE3htg",
+      "titulo": "ขอบคุณความพยายามที่ทำให้เราได้เจอกัน [#บิ๊นท์สิรีธร] [#ปุยนุ่นวรางค์ศิริ]",
+      "slug": "khobkhun-khwam-phayayam-bint-puynoon"
+    },
+    {
+      "youtubeId": "1Xg2V5McaI8",
+      "titulo": "[Eng Sub] Reaction EP.6 | Love Me To Hurt Me รัก = ร้าย | 3Plus",
+      "slug": "reaction-ep6-love-me-to-hurt-me-3plus",
+      "serie": "Love Me To Hurt Me"
+    },
+    {
+      "youtubeId": "w7b0HF78W_w",
+      "titulo": "VTR Interview | 12:12 Nur’s 26th Birthday Chapter | S.nur Entertainment",
+      "slug": "vtr-interview-nur-26th-birthday"
+    },
+    {
+      "youtubeId": "THLwT458woA",
+      "titulo": "[Behind The Scenes] มีคนเป็นแฟนกัน... | Oxytoxin จุนใจไอดาว EP.6",
+      "slug": "behind-the-scenes-oxytoxin-ep6",
+      "serie": "Oxytoxin จุนใจไอดาว",
+      "ordenSerie": 6
+    },
+    {
+      "youtubeId": "QOGd3wg8Xw8",
+      "titulo": "REACTION : “รักนี้ตีตรา EP.5 ❤️‍🔥💍”",
+      "slug": "reaction-rak-ni-tee-tra-ep5"
+    },
+    {
+      "youtubeId": "GB5wI2WFbGs",
+      "titulo": "[Behind The Scenes] | Love On Hire | รับจ้างเลิกรัก | EP.9",
+      "slug": "behind-the-scenes-love-on-hire-ep9",
+      "serie": "Love On Hire"
+    },
+    {
+      "youtubeId": "cXgYVbIMuYw",
+      "titulo": "REACT [#OxytoxinSeriesEP5] 🕶️📹 | จึ้งมากแม่ มันจะไอนั่นกันหมด 🤭🥵",
+      "slug": "react-oxytoxin-series-ep5",
+      "serie": "Oxytoxin จุนใจไอดาว",
+      "ordenSerie": 5
+    },
+    {
       "youtubeId": "p034VuP5RS0",
       "titulo": "ถ้าเขาเป็นคนสำคัญของสอง แล้วโอ๊ะควรยืนตรงไหน... | รัก = ร้าย Love Me To Hurt Me EP.6 | 3Plus",
       "slug": "love-me-to-hurt-me-ep6-3plus",
@@ -129,14 +176,14 @@
       "youtubeId": "h62gzeEb35A",
       "titulo": "[Behind The Scenes] พี่เท่หรือไม่! | Oxytoxin จุนใจไอดาว EP.5",
       "slug": "behind-the-scenes-oxytoxin-ep5",
-      "serie": "Oxytoxin - Behind The Scenes",
+      "serie": "Oxytoxin จุนใจไอดาว",
       "ordenSerie": 5
     },
     {
       "youtubeId": "gl_3mhKGQiE",
       "titulo": "[Behind The Scenes] The Original of TOXXIN | Oxytoxin จุนใจไอดาว EP.4",
       "slug": "behind-the-scenes-oxytoxin-ep4",
-      "serie": "Oxytoxin - Behind The Scenes",
+      "serie": "Oxytoxin จุนใจไอดาว",
       "ordenSerie": 4
     },
     {
@@ -200,21 +247,21 @@
       "youtubeId": "7eaWUlfZxOQ",
       "titulo": "REACT #OxytoxinSeriesEP1 | แค่เริ่มต้นตัวแม่แก๊ง TOXXXXXIN ยังเริ่ดขนาดนี้",
       "slug": "react-oxytoxin-series-ep1",
-      "serie": "Oxytoxin - Reactions",
+      "serie": "Oxytoxin จุนใจไอดาว",
       "ordenSerie": 1
     },
     {
       "youtubeId": "2zbQ2sU_3uc",
       "titulo": "REACT #OxytoxinSeriesEP3 | ก็ต้องเลือกพี่ๆ TOXXXXXIN NO.3 กันแล้วมั้ยคะ",
       "slug": "react-oxytoxin-series-ep3",
-      "serie": "Oxytoxin - Reactions",
+      "serie": "Oxytoxin จุนใจไอดาว",
       "ordenSerie": 3
     },
     {
       "youtubeId": "1fLX3cSx4ro",
       "titulo": "REACT #OxytoxinSeriesEP4 | แล้วใครมันจะแซ่บได้เท่าตัวแม่แก๊ง TOXXXXXIN ล่ะคะ",
       "slug": "react-oxytoxin-series-ep4",
-      "serie": "Oxytoxin - Reactions",
+      "serie": "Oxytoxin จุนใจไอดาว",
       "ordenSerie": 4
     },
     {
@@ -279,7 +326,7 @@
       "titulo": "[Behind The Scenes] พี่ๆ TOXXXXXIN สวยด้วย แถมตลกอีก... | Oxytoxin จุนใจไอดาว EP.3",
       "slug": "behind-the-scenes-oxytoxin-ep3",
       "ordenSerie": 3,
-      "serie": "Oxytoxin - Behind The Scenes"
+      "serie": "Oxytoxin จุนใจไอดาว"
     },
     {
       "youtubeId": "srVpZxBJenc",
@@ -364,7 +411,7 @@
       "titulo": "[Behind The Scenes] มีคนโดนแกล้ง😾 | Oxytoxin จุนใจไอดาว EP.2",
       "slug": "behind-the-scenes-oxytoxin-ep2-someone-got-pranked",
       "ordenSerie": 2,
-      "serie": "Oxytoxin - Behind The Scenes"
+      "serie": "Oxytoxin จุนใจไอดาว"
     },
     {
       "youtubeId": "iwtvmV7cM1M",
@@ -1272,7 +1319,7 @@
       "titulo": "[Behind The Scenes] ทำความรู้จักแก๊ง TOXXXXXIN✨ | Oxytoxin จุนใจไอดาว EP.1",
       "slug": "behind-the-scenes-oxytoxin-ep1",
       "ordenSerie": 1,
-      "serie": "Oxytoxin - Behind The Scenes"
+      "serie": "Oxytoxin จุนใจไอดาว"
     },
     {
       "youtubeId": "qh4qlM4hUSU",
@@ -1333,53 +1380,6 @@
       "youtubeId": "oAeWkgTZQsA",
       "titulo": "Behind The Scene EP.2 | WeTV Original l “ข่มขลัง” (Khom Khlang The Series)",
       "slug": "behind-the-scene-ep2-khom-khlang"
-    },
-    {
-      "youtubeId": "VCIm420GKW8",
-      "titulo": "Mind นัดมา EP.7 | Mind นัดมา RECAP",
-      "slug": "mind-nad-ma-ep7-recap",
-      "serie": "Mind นัดมา"
-    },
-    {
-      "youtubeId": "_xoEvfE3htg",
-      "titulo": "ขอบคุณความพยายามที่ทำให้เราได้เจอกัน [#บิ๊นท์สิรีธร] [#ปุยนุ่นวรางค์ศิริ]",
-      "slug": "khobkhun-khwam-phayayam-bint-puynoon"
-    },
-    {
-      "youtubeId": "1Xg2V5McaI8",
-      "titulo": "[Eng Sub] Reaction EP.6 | Love Me To Hurt Me รัก = ร้าย | 3Plus",
-      "slug": "reaction-ep6-love-me-to-hurt-me-3plus",
-      "serie": "Love Me To Hurt Me"
-    },
-    {
-      "youtubeId": "w7b0HF78W_w",
-      "titulo": "VTR Interview | 12:12 Nur’s 26th Birthday Chapter | S.nur Entertainment",
-      "slug": "vtr-interview-nur-26th-birthday"
-    },
-    {
-      "youtubeId": "THLwT458woA",
-      "titulo": "[Behind The Scenes] มีคนเป็นแฟนกัน... | Oxytoxin จุนใจไอดาว EP.6",
-      "slug": "behind-the-scenes-oxytoxin-ep6",
-      "serie": "Oxytoxin - Behind The Scenes",
-      "ordenSerie": 6
-    },
-    {
-      "youtubeId": "QOGd3wg8Xw8",
-      "titulo": "REACTION : “รักนี้ตีตรา EP.5 ❤️‍🔥💍”",
-      "slug": "reaction-rak-ni-tee-tra-ep5"
-    },
-    {
-      "youtubeId": "GB5wI2WFbGs",
-      "titulo": "[Behind The Scenes] | Love On Hire | รับจ้างเลิกรัก | EP.9",
-      "slug": "behind-the-scenes-love-on-hire-ep9",
-      "serie": "Love On Hire"
-    },
-    {
-      "youtubeId": "cXgYVbIMuYw",
-      "titulo": "REACT [#OxytoxinSeriesEP5] 🕶️📹 | จึ้งมากแม่ มันจะไอนั่นกันหมด 🤭🥵",
-      "slug": "react-oxytoxin-series-ep5",
-      "serie": "Oxytoxin - Reactions",
-      "ordenSerie": 5
     }
   ]
 }
