@@ -20,7 +20,7 @@ eleventyComputed:
   <h1>📺 {{ serie.titulo }}{% if serie.anio %} <span class="ficha-anio">({{ serie.anio }})</span>{% endif %}</h1>
   {% if serie.genero %}<p class="seccion-sub seccion-sub-reproductor">{{ serie.genero }}</p>{% endif %}
 
-  <section class="reproductor-principal" data-reproductor-series-tv data-autoplay aria-label="Reproductor de {{ serie.titulo }}">
+  <section class="reproductor-principal{% if serie.formato == 'vertical' %} reproductor-formato-vertical{% endif %}" data-reproductor-series-tv data-autoplay aria-label="Reproductor de {{ serie.titulo }}">
     <div class="video-wrapper">
       <iframe src="https://www.youtube.com/embed/{{ srcInicial }}{{ "&" if "?" in srcInicial else "?" }}playsinline=1" title="{{ serie.titulo }}" allow="autoplay; fullscreen" allowfullscreen></iframe>
     </div>

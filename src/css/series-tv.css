@@ -223,3 +223,20 @@ a.tarjeta-serie-tv-btn { display: inline-block; text-decoration: none; }
 }
 .barra-instalar-cerrar { flex: 0 0 auto; color: #fff; font-size: 1.5rem; line-height: 1; padding: 4px 6px; opacity: 0.8; }
 body.con-barra-instalar { padding-bottom: 72px; }
+
+/* Shock Me Girls: playlist con imagen vertical dentro de YouTube.
+   Se mantiene el formato 16:9 del iframe para no deformar ni cortar el video;
+   solo se limita el ancho y se centra el reproductor en estas dos fichas. */
+.reproductor-formato-vertical .video-wrapper {
+  width: min(calc(100vw - 24px), 560px);
+  max-width: 560px;
+  margin: 0 auto;
+  aspect-ratio: 16 / 9;
+  border-radius: var(--radio-chico);
+}
+@media (max-width: 600px) {
+  .reproductor-formato-vertical .video-wrapper {
+    width: calc(100vw - 20px);
+    max-width: 560px;
+  }
+}
