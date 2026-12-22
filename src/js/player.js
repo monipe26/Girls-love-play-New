@@ -665,6 +665,14 @@ if (reproductorSeriesTv) {
   }
   abrirDesdeHash();
   window.addEventListener("hashchange", abrirDesdeHash);
+
+  // Chrome puede restaurar esta ficha desde BFCache con el iframe de YouTube
+  // en un estado visual reducido. El progreso ya se guarda en pagehide;
+  // al volver, recargamos solo esta ficha para reconstruir el reproductor
+  // con sus dimensiones normales y ofrecer "Seguir viendo" si corresponde.
+  window.addEventListener("pageshow", (evento) => {
+    if (evento.persisted) window.location.reload();
+  });
 }
 
 // Ficha de una serie con varias partes (/catalogo/nombre-de-la-serie/): un solo
