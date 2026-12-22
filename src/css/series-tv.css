@@ -224,6 +224,21 @@ a.tarjeta-serie-tv-btn { display: inline-block; text-decoration: none; }
 .barra-instalar-cerrar { flex: 0 0 auto; color: #fff; font-size: 1.5rem; line-height: 1; padding: 4px 6px; opacity: 0.8; }
 body.con-barra-instalar { padding-bottom: 72px; }
 
-/* El reproductor principal ya ocupa todo el ancho de la pantalla en
-   components.css. El video interno conserva el 100% de ese contenedor;
-   no debe volver a calcular 100vw ni márgenes de pantalla por separado. */
+/* Shock Me Girls: mantener el contenedor a ancho completo también cuando
+   el navegador restaura la ficha desde la caché de navegación. El iframe
+   ocupa siempre el wrapper, sin imponerle un tamaño fijo. */
+.reproductor-formato-vertical {
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+.reproductor-formato-vertical .video-wrapper {
+  width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+}
+.reproductor-formato-vertical .video-wrapper iframe {
+  width: 100% !important;
+  height: 100% !important;
+}

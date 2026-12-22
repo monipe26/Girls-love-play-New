@@ -666,13 +666,31 @@ if (reproductorSeriesTv) {
   abrirDesdeHash();
   window.addEventListener("hashchange", abrirDesdeHash);
 
-  // Chrome puede restaurar esta ficha desde BFCache con el iframe de YouTube
-  // en un estado visual reducido. El progreso ya se guarda en pagehide;
-  // al volver, recargamos solo esta ficha para reconstruir el reproductor
-  // con sus dimensiones normales y ofrecer "Seguir viendo" si corresponde.
+  // Al volver con la flecha del navegador, Chrome puede restaurar desde
+  // BFCache el iframe de YouTube con dimensiones visuales antiguas. En vez
+  // de recargar toda la página (que puede conservar el problema), forzamos
+  // el recálculo del contenedor y del iframe al recuperar la ficha.
+  const reajustarTamanoReproductor = () => {
+    const wrapperActual = reproductorSeriesTv.querySelector(".video-wrapper");
+    const iframeActual = wrapperActual && wrapperActual.querySelector("iframe");
+    if (!wrapperActual || !iframeActual) return;
+    reproductorSeriesTv.style.width = "100vw";
+    reproductorSeriesTv.style.maxWidth = "100vw";
+    reproductorSeriesTv.style.marginLeft = "calc(50% - 50vw)";
+    reproductorSeriesTv.style.marginRight = "calc(50% - 50vw)";
+    wrapperActual.style.width = "100%";
+    wrapperActual.style.maxWidth = "100%";
+    wrapperActual.style.aspectRatio = "16 / 9";
+    iframeActual.style.setProperty("width", "100%", "important");
+    iframeActual.style.setProperty("height", "100%", "important");
+    // Lectura de layout para obligar al navegador a recalcular las medidas.
+    void wrapperActual.offsetWidth;
+  };
   window.addEventListener("pageshow", (evento) => {
-    if (evento.persisted) window.location.reload();
+    if (!evento.persisted) return;
+    requestAnimationFrame(() => requestAnimationFrame(reajustarTamanoReproductor));
   });
+  window.addEventListener("resize", reajustarTamanoReproductor);
 }
 
 // Ficha de una serie con varias partes (/catalogo/nombre-de-la-serie/): un solo
