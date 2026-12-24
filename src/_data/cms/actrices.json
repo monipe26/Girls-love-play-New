@@ -2396,6 +2396,22 @@
         }
       ],
       "instagram": "https://www.instagram.com/yoko/"
+    },
+    {
+      "nombre": "Tian Atcharee",
+      "slug": "tian-atcharee-gl-actriz",
+      "nombreOriginal": "เทียน อัจฉรี บัวเขียว",
+      "apodo": "TianKitty",
+      "foto": "/assets/images/actrices/tian-atcharee.webp",
+      "nacimiento": "1995-12-24",
+      "nacionalidad": "Tailandesa",
+      "series": [
+        {
+          "titulo": "Mission: Love Or Lies",
+          "anio": "2025"
+        }
+      ],
+      "instagram": "https://www.instagram.com/tianatcharee/"
     }
   ]
 }
