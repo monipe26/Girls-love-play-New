@@ -1,0 +1,1357 @@
+/* ===== HEADER ===== */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--espacio-sm);
+  padding: var(--espacio-sm);
+  background: var(--color-fondo);
+  box-shadow: var(--sombra-header);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.logo { order: 1; flex-basis: 100%; display: flex; justify-content: center; }
+.menu-toggle { position: absolute; top: var(--espacio-sm); right: var(--espacio-sm); }
+.header-acciones { order: 2; flex-basis: 100%; display: flex; align-items: center; justify-content: center; gap: var(--espacio-xs); }
+.menu-principal { order: 4; }
+.search-form { order: 5; }
+
+.logo img { height: 34px; width: auto; }
+
+.menu-toggle {
+  width: 32px; height: 24px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  flex-shrink: 0;
+}
+.menu-toggle span {
+  height: 3px; background: var(--color-texto); border-radius: 2px;
+}
+
+.btn-buscar,
+.btn-icono {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px; height: 34px;
+  border-radius: 50%;
+  color: var(--color-primario);
+  transition: background 0.2s ease;
+}
+.btn-buscar:hover,
+.btn-icono:hover { background: var(--color-fondo-alt); }
+
+/* Selector de idioma (Google Translate): botón propio + desplegable con
+   los idiomas; el widget real de Google queda oculto y este botón lo
+   maneja por atrás (ver /js/idioma.js). */
+.selector-idioma { position: relative; }
+
+.menu-idiomas {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 10px;
+  background: var(--color-fondo-alt);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: var(--radio-chico);
+  padding: var(--espacio-sm);
+  min-width: 160px;
+  max-width: calc(100vw - 24px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+  z-index: 70;
+}
+.menu-idiomas[hidden] { display: none; }
+.menu-idiomas li + li { margin-top: 3px; }
+.menu-idiomas button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  border: none;
+  border-radius: var(--radio-chico);
+  background: none;
+  color: var(--color-texto);
+  font-size: 0.9rem;
+  font-family: inherit;
+  cursor: pointer;
+}
+.menu-idiomas button:hover,
+.menu-idiomas button:focus-visible {
+  background: var(--color-primario);
+  color: #fff;
+}
+
+/* El widget real de Google Translate: se mantiene en el DOM (Google lo
+   necesita para inicializarse) pero oculto visualmente, "clip" en vez de
+   display:none para no arriesgar a que Google no lo inicialice bien. */
+.google-translate-oculto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* Google agrega, cuando hay una traducción activa, una barra gris arriba
+   de todo el sitio (con su propio ícono/link "Mostrar original") y
+   resalta el texto traducido con un subrayado feo. Se tapan las dos
+   cosas — con varios selectores de refuerzo, porque Google a veces
+   cambia levemente cómo arma ese banner — para que no rompan el diseño.
+   El JS de /js/idioma.js hace un refuerzo extra por las dudas. */
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+body > .skiptranslate:not(#google_translate_element),
+#goog-gt-tt,
+.goog-te-balloon-frame,
+.goog-te-gadget-icon {
+  display: none !important;
+  height: 0 !important;
+  visibility: hidden !important;
+}
+body { top: 0 !important; position: static !important; }
+.goog-text-highlight { background: none !important; box-shadow: none !important; }
+
+
+/* Botón de modo oscuro: se ve el sol en modo claro y la luna en modo
+   oscuro (el cambio de atributo lo hace menu.js, esto solo alterna cuál
+   de los dos íconos se muestra). */
+.btn-modo-oscuro .icono-luna { display: none; }
+html[data-tema="oscuro"] .btn-modo-oscuro .icono-sol { display: none; }
+html[data-tema="oscuro"] .btn-modo-oscuro .icono-luna { display: block; }
+
+.search-form {
+  flex-basis: 100%;
+  display: flex;
+  align-items: center;
+  background: var(--color-fondo-alt);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio-pill);
+  padding: 6px 14px;
+  margin-top: var(--espacio-xs);
+}
+.search-form[hidden] { display: none; }
+.search-form input { background: none; border: none; color: var(--color-texto); flex: 1; }
+.search-form button { color: var(--color-primario); }
+
+/* ===== MENÚ ===== */
+.menu-principal {
+  background: var(--color-fondo);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.25s ease;
+  width: 100%;
+  flex-basis: 100%;
+}
+.menu-principal.abierto { max-height: 600px; }
+
+.menu-principal ul { padding: var(--espacio-xs) var(--espacio-sm); }
+.menu-principal li { border-bottom: 1px solid var(--color-borde); }
+.menu-principal a {
+  display: block;
+  padding: 12px 0;
+  font-family: var(--fuente-titulos);
+  font-weight: 600;
+  font-size: 1.05rem;
+  letter-spacing: 0.02em;
+  color: var(--color-texto);
+}
+.menu-principal a:hover { color: var(--color-primario); }
+
+.tiene-submenu {
+  position: relative;
+}
+.tiene-submenu > a { padding-right: 40px; }
+
+.submenu-toggle {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-texto-sec);
+  font-size: 0.75rem;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+.tiene-submenu.abierto .submenu-toggle {
+  transform: rotate(180deg);
+  color: var(--color-primario);
+}
+
+.tiene-submenu .submenu {
+  /* padding explícito (no solo padding-left): sin esto, el padding vertical
+     que heredaba de ".menu-principal ul" (arriba/abajo) queda "atrapado" y
+     no lo puede tapar max-height:0, dejando un espacio vacío fantasma
+     debajo de Series/Actrices en el menú móvil aunque esté cerrado. */
+  padding: 0 0 0 var(--espacio-md);
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.25s ease;
+}
+.tiene-submenu.abierto .submenu {
+  max-height: 300px;
+}
+.tiene-submenu .submenu li { border-bottom: none; }
+.tiene-submenu .submenu a { color: var(--color-texto-sec); font-size: 1rem; padding: 8px 0; }
+
+/* Indicador visual de que el ítem tiene un submenú (solo escritorio; en móvil
+   se usa el botón .submenu-toggle en su lugar, ver responsive.css) */
+.tiene-submenu > a::after {
+  content: "▾";
+  display: none;
+  margin-left: 6px;
+  font-size: 0.65em;
+  color: var(--color-texto-sec);
+  transition: transform 0.2s ease;
+  vertical-align: middle;
+}
+.tiene-submenu:hover > a::after,
+.tiene-submenu:focus-within > a::after {
+  transform: rotate(180deg);
+  color: var(--color-primario);
+}
+
+/* ===== TICKER DE NOTICIAS ===== */
+.ticker {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-sm);
+  background: var(--color-degradado);
+  color: #fff;
+  padding: 10px var(--espacio-sm);
+  position: sticky;
+  top: 0;
+  z-index: 40;
+}
+
+.ticker-etiqueta {
+  flex-shrink: 0;
+  font-family: var(--fuente-titulos);
+  font-weight: 700;
+  font-size: 0.8rem;
+  white-space: nowrap;
+  background: rgba(255, 255, 255, 0.18);
+  padding: 4px 10px;
+  border-radius: var(--radio-pill);
+}
+
+.ticker-btn {
+  flex-shrink: 0;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.3rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.ticker-lista {
+  display: flex;
+  gap: var(--espacio-lg);
+  overflow-x: auto;
+  scroll-behavior: auto;
+  list-style: none;
+  flex: 1;
+  min-width: 0;
+  scrollbar-width: none;
+}
+.ticker-lista::-webkit-scrollbar { display: none; }
+.ticker-lista li { flex-shrink: 0; }
+.ticker-lista a {
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.ticker-lista a:hover { text-decoration: underline; }
+
+/* ===== CARRUSEL (3 banners) ===== */
+.carrusel {
+  position: relative;
+  overflow: hidden;
+}
+.carrusel-track {
+  display: flex;
+  transition: transform 0.4s ease;
+}
+.carrusel-slide {
+  min-width: 100%;
+  position: relative;
+}
+.carrusel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.4);
+  color: white;
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+}
+.carrusel-btn.prev { left: 8px; }
+.carrusel-btn.next { right: 8px; }
+.carrusel-slide img { aspect-ratio: 16 / 5; object-fit: cover; }
+
+/* ===== REPRODUCTOR PRINCIPAL ===== */
+.video-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: black;
+  border-radius: var(--radio-chico);
+  overflow: hidden;
+}
+.video-wrapper iframe {
+  width: 100%; height: 100%; border: 0;
+}
+.reproductor-titulo {
+  padding: var(--espacio-sm) var(--espacio-sm) 0;
+  color: var(--color-texto);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-align: center;
+}
+.reproductor-sinopsis {
+  padding: 4px var(--espacio-sm) 0;
+  color: var(--color-texto-sec);
+  font-size: 0.85rem;
+  text-align: center;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* Reproductor de Series TV: de punta a punta de la pantalla (mobile y
+   escritorio), aunque esté dentro de ".seccion" (que tiene max-width y
+   padding). Se lo "saca" del contenedor centrado con el truco de ancho
+   de viewport, y se le deja el padding solo al título/nav para que el
+   texto y los botones no queden pegados al borde. */
+.reproductor-principal {
+  width: 100vw;
+  max-width: 100vw;
+  margin-left: calc(50% - 50vw);
+  margin-right: calc(50% - 50vw);
+}
+/* Achica el espacio entre el subtítulo y el reproductor de Series TV
+   (el margin-bottom grande de ".seccion-sub" quedaba como un hueco
+   vacío antes de que arranque el video). */
+/* Menos separación con el ticker en Series TV (el padding-top grande
+   por defecto de .seccion dejaba demasiado aire debajo de la franja). */
+.seccion-series-tv { padding-top: var(--espacio-sm); }
+.seccion-sub-reproductor { margin-bottom: var(--espacio-xs); }
+.reproductor-principal .video-wrapper { border-radius: 0; }
+.reproductor-principal .reproductor-titulo,
+.reproductor-principal .reproductor-nav {
+  padding-left: var(--espacio-sm);
+  padding-right: var(--espacio-sm);
+}
+.reproductor-principal + .grid-tarjetas { margin-top: var(--espacio-lg); }
+
+/* ===== GRID DE TARJETAS ===== */
+.grid-tarjetas {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--espacio-sm);
+}
+.grid-tarjetas.grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* Tarjeta de serie (estilo Netflix) */
+.tarjeta-serie {
+  display: block;
+  border-radius: var(--radio-chico);
+  overflow: hidden;
+  box-shadow: var(--sombra-tarjeta);
+  background: var(--color-superficie);
+}
+.tarjeta-serie img { aspect-ratio: 2 / 3; object-fit: cover; }
+.tarjeta-titulo {
+  display: block;
+  padding: var(--espacio-xs);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Tarjeta de cover para Series TV: al pasar el mouse (o tocar en mobile)
+   se ve la sinopsis, el año y el género encima de la portada. Al hacer
+   clic, carga el video en el reproductor principal de arriba. */
+.grid-series-tv { grid-template-columns: repeat(3, 1fr); }
+.tarjeta-serie-tv {
+  display: block;
+  text-align: left;
+  border-radius: var(--radio-chico);
+  overflow: hidden;
+  background: var(--color-superficie);
+  box-shadow: var(--sombra-tarjeta);
+  transition: transform 0.2s ease;
+}
+.tarjeta-serie-tv { cursor: pointer; }
+.tarjeta-serie-tv:hover,
+.tarjeta-serie-tv:focus-visible,
+.tarjeta-serie-tv.abierta { transform: translateY(-4px); }
+.tarjeta-serie-tv:focus-visible { outline: 2px solid var(--color-primario); outline-offset: 2px; }
+.tarjeta-serie-tv.activo { outline: 2px solid var(--color-primario); }
+.tarjeta-serie-tv-portada { position: relative; display: block; }
+.tarjeta-serie-tv-portada img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block; }
+/* Capa con la sinopsis, encima del cover. Oculta por defecto (y sin captar toques,
+   así en celular un toque en el cover no aprieta un botón invisible). Se muestra:
+   - PC: al pasar el mouse o al enfocar la tarjeta con el teclado,
+   - celular: cuando la tarjeta tiene la clase .abierta (la pone player.js al tocarla). */
+.tarjeta-serie-tv-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 4px;
+  padding: var(--espacio-sm);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.9) 0%, rgba(0, 0, 0, 0.55) 55%, transparent 100%);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+.tarjeta-serie-tv.abierta .tarjeta-serie-tv-overlay,
+.tarjeta-serie-tv:focus-within .tarjeta-serie-tv-overlay {
+  opacity: 1;
+  pointer-events: auto;
+}
+@media (hover: hover) {
+  .tarjeta-serie-tv:hover .tarjeta-serie-tv-overlay {
+    opacity: 1;
+    pointer-events: auto;
+  }
+}
+.tarjeta-serie-tv-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #fff;
+}
+.tarjeta-serie-tv-genero { color: var(--color-primario-hover); }
+.tarjeta-serie-tv-sinopsis {
+  font-size: 0.75rem;
+  line-height: 1.3;
+  color: #fff;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.tarjeta-serie-tv-titulo {
+  display: block;
+  padding: var(--espacio-xs) var(--espacio-sm);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* Tarjeta de noticia/artículo */
+.tarjeta-noticia {
+  background: var(--color-superficie);
+  border-radius: var(--radio);
+  overflow: hidden;
+  box-shadow: var(--sombra-tarjeta);
+}
+.tarjeta-noticia img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.tarjeta-noticia h3 {
+  padding: 6px var(--espacio-sm) 0;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.tarjeta-noticia p {
+  padding: 4px var(--espacio-sm) var(--espacio-sm);
+  color: var(--color-texto-sec);
+  font-size: 0.8rem;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.tarjeta-fecha {
+  display: block;
+  padding: 6px var(--espacio-sm) 0;
+  color: var(--color-primario-hover);
+  font-size: 0.75rem;
+}
+
+/* Tarjeta de video (OST / Comunidad) */
+.tarjeta-video {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  text-align: left;
+  background: var(--color-superficie);
+  border-radius: var(--radio);
+  overflow: hidden;
+  box-shadow: var(--sombra-tarjeta);
+}
+.tarjeta-video-thumb {
+  position: relative;
+  display: block;
+}
+.tarjeta-video-thumb img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.tarjeta-video-play {
+  position: absolute;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--color-primario);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.1rem;
+}
+.tarjeta-video-info { padding: var(--espacio-xs) var(--espacio-sm) var(--espacio-sm); }
+.tarjeta-video-titulo {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.tarjeta-video-autor { display: block; color: var(--color-primario-hover); font-size: 0.8rem; }
+.tarjeta-video-sinopsis {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-top: 4px;
+  color: var(--color-texto-sec);
+  font-size: 0.8rem;
+  line-height: 1.3;
+}
+
+/* ===== PAGINACIÓN ===== */
+.paginacion {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: var(--espacio-lg);
+}
+.paginacion a {
+  background: rgba(236, 47, 143, 0.25);
+  color: var(--color-texto);
+  padding: 5px 9px;
+  font-size: 0.85rem;
+  border-radius: var(--radio-chico);
+  font-weight: 600;
+}
+.paginacion a.activo {
+  background: var(--color-primario);
+}
+.paginacion-puntos {
+  padding: 8px 4px;
+  color: var(--color-texto);
+  opacity: 0.6;
+  font-weight: 600;
+}
+
+/* ===== FICHA DE SERIE ===== */
+.ficha-serie-cabecera {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-md);
+  padding: var(--espacio-lg) var(--espacio-sm);
+  max-width: 900px;
+  margin: 0 auto;
+}
+.ficha-portada { border-radius: var(--radio); box-shadow: var(--sombra-tarjeta); max-width: 220px; }
+.ficha-anio { color: var(--color-texto-sec); font-weight: 400; }
+.ficha-datos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espacio-xs) var(--espacio-md);
+  margin: var(--espacio-xs) 0 var(--espacio-sm);
+}
+.ficha-dato {
+  display: flex;
+  gap: 4px;
+  font-size: 0.9rem;
+  margin: 0;
+}
+.ficha-dato dt {
+  font-weight: 700;
+  color: var(--color-primario-hover);
+}
+.ficha-dato dd {
+  margin: 0;
+  color: var(--color-texto);
+}
+.ficha-sinopsis {
+  max-height: 4.5em;
+  overflow: hidden;
+  color: var(--color-texto-sec);
+}
+.ficha-sinopsis.expandida { max-height: none; }
+.btn-leer-mas {
+  color: var(--color-primario-hover);
+  font-weight: 600;
+  margin-top: var(--espacio-xs);
+}
+
+.ficha-reproductor { max-width: 480px; margin: 0 auto; padding: 0 var(--espacio-sm) var(--espacio-lg); }
+.ficha-reproductor-titulo {
+  font-weight: 700;
+  color: var(--color-primario-hover);
+  margin-bottom: var(--espacio-xs);
+}
+.lista-partes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: var(--espacio-sm); }
+.btn-parte {
+  background: var(--color-superficie);
+  padding: 8px 14px;
+  border-radius: var(--radio-chico);
+  font-weight: 600;
+}
+.btn-parte.activo { background: var(--color-primario); }
+.episodio-bloque { margin-bottom: var(--espacio-md); }
+
+/* ===== NAV EPISODIO ANTERIOR / SIGUIENTE ===== */
+.reproductor-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--espacio-md);
+  margin: var(--espacio-sm) 0 0;
+}
+.btn-nav-episodio {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--color-fondo-alt);
+  border: 1.5px solid var(--color-primario);
+  color: var(--color-primario);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
+}
+.btn-nav-episodio:hover:not(:disabled),
+.btn-nav-episodio:active:not(:disabled),
+.btn-nav-episodio:focus-visible:not(:disabled) { background: var(--color-primario); color: #fff; }
+.btn-nav-episodio:disabled { opacity: 0.4; cursor: default; }
+
+/* Corazón central: placeholder hasta subir la imagen definitiva */
+.reproductor-corazon {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: var(--color-primario-hover);
+  filter: drop-shadow(0 0 6px rgba(236, 47, 143, 0.5));
+}
+.reproductor-corazon img { width: 100%; height: 100%; object-fit: contain; }
+
+/* ===== ARTÍCULOS ===== */
+.articulo { max-width: 760px; margin: 0 auto; padding: var(--espacio-lg) var(--espacio-sm); }
+.articulo-imagen { border-radius: var(--radio); margin-bottom: var(--espacio-sm); aspect-ratio: 16/9; object-fit: cover; }
+.articulo-fecha { color: var(--color-primario-hover); font-size: 0.85rem; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.articulo-separador { opacity: 0.5; }
+.articulo-tiempo-lectura { color: var(--color-texto-sec); }
+.articulo-cuerpo { margin-top: var(--espacio-md); margin-bottom: var(--espacio-lg); color: var(--color-texto-sec); }
+.articulo-cuerpo p { margin-bottom: var(--espacio-sm); }
+.articulo-cuerpo img { display: block; max-width: 100%; height: auto; margin: var(--espacio-sm) auto; border-radius: var(--radio-md, 12px); }
+.articulo-trailer { margin: var(--espacio-md) 0; }
+.articulo-trailer-titulo { font-weight: 700; margin-bottom: var(--espacio-xs); }
+/* ===== Compartir la nota (WhatsApp, Facebook, X, Telegram, copiar link) ===== */
+.articulo-compartir { margin: var(--espacio-lg) 0; text-align: center; }
+.articulo-compartir-titulo { font-weight: 700; font-size: 0.9rem; margin-bottom: 6px; }
+.compartir-botones { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.compartir-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+  min-height: 34px; padding: 0 12px;
+  border: 0; border-radius: 4px;
+  font: inherit; font-size: 0.78rem; font-weight: 600; line-height: 1;
+  color: #fff; cursor: pointer; text-decoration: none;
+}
+.compartir-btn:hover, .compartir-btn:focus-visible { opacity: 0.88; text-decoration: none; }
+.compartir-btn[hidden] { display: none; }
+.compartir-whatsapp { background: #1fa855; }
+.compartir-facebook { background: #1877f2; }
+.compartir-x { background: #111; padding: 0 14px; }
+.compartir-x svg { display: block; }
+.compartir-telegram { background: #229ed9; }
+.compartir-copiar, .compartir-mas { background: var(--color-primario); }
+.compartir-estado { min-height: 1.3em; margin: 6px 0 0; font-size: 0.8rem; color: var(--color-texto-sec); }
+
+.articulo-volver {
+  text-align: center;
+  margin-top: var(--espacio-xl);
+  padding-top: var(--espacio-lg);
+  padding-bottom: var(--espacio-xl);
+  border-top: 1px solid var(--color-borde);
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+  background: var(--color-fondo-oscuro);
+  padding: var(--espacio-lg) var(--espacio-md) calc(var(--espacio-lg) + 50px);
+}
+/* En modo oscuro el fondo general de la página pasa a ser prácticamente el
+   mismo color que --color-fondo-oscuro, y el footer (que siempre usa ese
+   color) se pierde contra el resto. Se lo oscurece un poco más solo en
+   modo oscuro para que se siga notando dónde empieza. */
+html[data-tema="oscuro"] .site-footer {
+  background: #100a1c;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.footer-top {
+  display: grid;
+  gap: var(--espacio-lg);
+  text-align: center;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+.footer-marca { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.footer-logo img { height: 32px; width: auto; }
+.footer-tagline { color: var(--color-texto-sobre-oscuro); font-size: 0.85rem; }
+.footer-apoyar { margin-top: var(--espacio-sm); }
+/* .footer-col a ya pone un gris violáceo a todos los links del footer (por
+   especificidad le gana a .btn-primario); este botón necesita texto blanco
+   sí o sí para leerse bien sobre el rosa de fondo. */
+.footer-col a.footer-apoyar { color: #fff; }
+
+.footer-col h2 {
+  font-family: var(--fuente-titulos);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--color-texto-sobre-oscuro);
+  margin-bottom: var(--espacio-xs);
+}
+.footer-col li { margin-bottom: 6px; }
+.footer-col a { color: var(--color-texto-sec); font-size: 0.82rem; }
+.footer-col a:hover { color: var(--color-primario-hover); }
+.footer-col p { color: var(--color-texto-sec); font-size: 0.82rem; }
+.footer-col p a { font-size: 0.82rem; }
+
+.footer-enlaces-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0 var(--espacio-lg);
+  text-align: left;
+}
+
+.footer-social { display: flex; gap: 8px; justify-content: center; margin-bottom: var(--espacio-md); }
+.footer-social a {
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--color-texto-sobre-oscuro);
+}
+.footer-social a:hover { background: var(--color-primario); }
+
+.footer-newsletter-titulo { margin-bottom: var(--espacio-xs); }
+.footer-legal { margin-top: var(--espacio-md); }
+.footer-legal-titulo { margin-bottom: var(--espacio-xs); }
+.footer-legal p { margin-bottom: var(--espacio-xs); line-height: 1.5; }
+.footer-newsletter {
+  display: flex;
+  background: rgba(255,255,255,0.08);
+  border-radius: var(--radio-pill);
+  padding: 4px 4px 4px 14px;
+}
+.footer-newsletter input {
+  background: none;
+  border: none;
+  color: var(--color-texto-sobre-oscuro);
+  flex: 1;
+  font-size: 0.82rem;
+}
+.footer-newsletter input::placeholder { color: var(--color-texto-sec); }
+.footer-newsletter button {
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  background: var(--color-primario);
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.footer-redes-aviso { margin-top: var(--espacio-sm); }
+/* Bandera de Argentina en SVG (el emoji 🇦🇷 no se dibuja en Chrome de Windows: se ve solo "AR") */
+.bandera-ar {
+  display: inline-block;
+  vertical-align: -2px;
+  margin-right: 2px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.3);
+}
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--espacio-sm);
+  margin-top: var(--espacio-lg);
+  padding-top: var(--espacio-md);
+  border-top: 1px solid rgba(255,255,255,0.1);
+  max-width: 1300px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+.footer-bottom-izq,
+.footer-bottom-der {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--espacio-md);
+}
+.footer-bottom a { color: var(--color-texto-sec); font-size: 0.78rem; }
+.footer-bottom a:hover { color: var(--color-primario-hover); }
+.footer-copy { color: var(--color-texto-sec); font-size: 0.78rem; }
+
+.btn-arriba {
+  position: fixed;
+  bottom: var(--espacio-md);
+  right: var(--espacio-md);
+  width: 44px; height: 44px;
+  border-radius: 50%;
+  background: var(--color-degradado);
+  color: white;
+  font-size: 1.2rem;
+  box-shadow: var(--sombra-tarjeta);
+  display: none;
+  z-index: 40;
+}
+.btn-arriba.visible { display: block; }
+
+.proximamente-aviso { color: var(--color-texto-sec); margin-top: var(--espacio-sm); }
+
+/* ===== ACTRICES GL ===== */
+.letras-filtro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--espacio-md);
+}
+.letra-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  min-width: 32px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: var(--radio-pill);
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.letra-pill.activo {
+  background: var(--color-degradado);
+  border-color: transparent;
+  color: white;
+}
+/* Letras sin actrices cargadas: se pueden tocar igual, pero se ven más tenues */
+.letra-pill.sin-actrices:not(.activo) { opacity: 0.5; }
+.letra-pill:hover:not(.activo) { border-color: var(--color-primario); color: var(--color-primario); }
+
+.grid-actrices {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--espacio-sm);
+}
+.tarjeta-actriz {
+  position: relative;
+  display: block;
+  width: 100%;
+  border: none;
+  padding: 0;
+  margin: 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  border-radius: var(--radio-chico);
+  overflow: hidden;
+  box-shadow: var(--sombra-tarjeta);
+  background: var(--color-fondo-oscuro);
+}
+.tarjeta-actriz img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+.tarjeta-actriz-overlay {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: var(--espacio-sm) var(--espacio-xs) var(--espacio-xs);
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75), transparent);
+  display: flex;
+  flex-direction: column;
+}
+.tarjeta-actriz-nombre {
+  color: var(--color-texto-sobre-oscuro);
+  font-weight: 700;
+  font-size: 0.85rem;
+  line-height: 1.2;
+}
+.tarjeta-actriz-apodo {
+  color: var(--color-primario-hover);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* ===== FICHA TÉCNICA DE ACTRIZ (modal) ===== */
+.modal-actriz {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--espacio-sm);
+}
+.modal-actriz[hidden] { display: none; }
+body.modal-actriz-abierto { overflow: hidden; }
+
+.modal-actriz-fondo {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.modal-actriz-caja {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-tarjeta);
+  padding: var(--espacio-md);
+}
+.modal-actriz-caja:focus { outline: none; }
+
+.modal-actriz-cerrar {
+  position: absolute;
+  top: var(--espacio-xs);
+  right: var(--espacio-xs);
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--color-primario);
+  font-size: 1rem;
+  background: transparent;
+}
+.modal-actriz-cerrar:hover { background: var(--color-fondo-alt); }
+
+.ficha-actriz-cabecera {
+  display: flex;
+  gap: var(--espacio-sm);
+  align-items: flex-start;
+  padding-right: var(--espacio-lg);
+}
+.ficha-actriz-foto {
+  width: 90px;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: var(--radio-chico);
+  flex-shrink: 0;
+}
+.ficha-actriz-texto h2 { margin: 0 0 2px; font-size: 1.15rem; }
+.ficha-actriz-original { color: var(--color-primario-hover); font-size: 0.85rem; margin: 0 0 6px; }
+.ficha-actriz-datos {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.82rem;
+  color: var(--color-texto-sec);
+}
+
+.ficha-actriz-seccion { margin-top: var(--espacio-md); }
+.ficha-actriz-seccion h3 {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-primario);
+  margin: 0 0 var(--espacio-xs);
+}
+.ficha-actriz-seccion p { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+
+.ficha-actriz-badges { display: flex; flex-wrap: wrap; gap: 6px; }
+.badge-serie,
+.badge-ship {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 12px;
+  border-radius: var(--radio-pill);
+  background: var(--color-fondo-alt);
+  color: var(--color-texto);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.badge-ship { background: var(--color-degradado); color: #fff; }
+.ficha-actriz-ship { vertical-align: middle; margin-left: 0.35rem; white-space: nowrap; }
+
+/* ===== CATÁLOGO: aviso "Próximamente" (temporal, hasta cargar el catálogo definitivo) ===== */
+.catalogo-proximamente {
+  max-width: 560px;
+  margin: var(--espacio-lg) auto;
+  padding: var(--espacio-lg) var(--espacio-md);
+  text-align: center;
+  background: #fff;
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-tarjeta);
+}
+.catalogo-proximamente-icono { display: block; font-size: 2.4rem; margin-bottom: var(--espacio-xs); }
+.catalogo-proximamente h2 { margin-bottom: var(--espacio-xs); }
+.catalogo-proximamente p { color: var(--color-texto-sec); margin-bottom: var(--espacio-xs); }
+
+/* ===== ARTÍCULO: migas, firma, pie de foto, fuente y relacionadas ===== */
+.migas { font-size: 0.8rem; margin-bottom: var(--espacio-sm); color: var(--color-texto-sec); }
+.migas ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px; margin: 0; padding: 0; }
+.migas li + li::before { content: "›"; margin-right: 4px; opacity: 0.6; }
+.migas a { color: var(--color-primario-hover); }
+.migas [aria-current="page"] { opacity: 0.85; }
+.articulo-figura { margin: 0; }
+.articulo-pie-foto { font-size: 0.8rem; color: var(--color-texto-sec); margin-top: -4px; margin-bottom: var(--espacio-sm); }
+.articulo-imagen { width: 100%; height: auto; }
+.articulo-autor { font-size: 0.85rem; color: var(--color-texto-sec); margin: 4px 0 0; }
+.articulo-etiquetas { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: var(--espacio-xs) 0 var(--espacio-sm); padding: 0; }
+.articulo-etiqueta { font-size: 0.78rem; padding: 3px 10px; border-radius: var(--radio-pill); background: var(--color-fondo-alt); color: var(--color-primario); border: 1px solid var(--color-borde); }
+.articulo-figura-2 { margin: var(--espacio-md) 0; }
+.articulo-imagen2 { width: 100%; height: auto; border-radius: var(--radio); display: block; margin-bottom: var(--espacio-xs); }
+.articulo-fuente, .articulo-serie-rel { font-size: 0.9rem; margin: var(--espacio-xs) 0; color: var(--color-texto-sec); }
+.articulo-relacionadas { margin: var(--espacio-lg) 0; }
+.articulo-relacionadas h2 { margin-bottom: var(--espacio-sm); }
+
+/* ===== PÁGINAS DE VIDEO Y DE SHIP (detalle) + tarjeta con enlace + banner con enlace ===== */
+.carrusel-enlace { display: block; }
+.tarjeta-video-caja { display: flex; flex-direction: column; min-width: 0; height: 100%; }
+.tarjeta-video-enlace { font-size: 0.78rem; margin: 4px 2px 0; color: var(--color-primario-hover); text-align: right; }
+.video-detalle-player { max-width: 860px; margin: 0 auto var(--espacio-md); }
+.video-detalle-texto { max-width: 860px; margin: 0 auto var(--espacio-md); line-height: 1.6; }
+.video-detalle-mas { margin: var(--espacio-lg) 0; }
+.video-detalle-mas h2 { margin-bottom: var(--espacio-sm); }
+.video-detalle-tarjeta { display: block; background: #fff; border-radius: var(--radio); box-shadow: var(--sombra-tarjeta); overflow: hidden; color: inherit; }
+.video-detalle-tarjeta img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.video-detalle-tarjeta .tarjeta-video-titulo { padding: var(--espacio-xs) var(--espacio-sm) var(--espacio-sm); }
+.ficha-ship-pagina { margin: var(--espacio-sm) 0; font-size: 0.9rem; }
+.ficha-ship-pagina a { color: var(--color-primario-hover); }
+
+/* ===== Botón para instalar la app (PWA) ===== */
+.btn-instalar-app {
+  display: inline-block; margin-top: var(--espacio-xs); padding: 8px 16px;
+  border-radius: 999px; border: 1px solid rgba(255,255,255,0.5);
+  background: transparent; color: #fff; font: inherit; font-size: 0.85rem; cursor: pointer;
+}
+.btn-instalar-app[hidden], .aviso-instalar-ios[hidden] { display: none; }
+.aviso-instalar-ios { margin-top: var(--espacio-xs); font-size: 0.8rem; color: rgba(255,255,255,0.85); }
+
+/* ===== Modo oscuro: el logo se ilumina un poquito ===== */
+html[data-tema="oscuro"] .logo img,
+html[data-tema="oscuro"] .footer-logo img {
+  filter: drop-shadow(0 0 5px rgba(255, 79, 168, 0.55)) drop-shadow(0 0 14px rgba(190, 130, 255, 0.35));
+}
+
+/* ===== Actrices: letras centradas en el celular ===== */
+@media (max-width: 767px) {
+  .letras-filtro { justify-content: center; }
+}
+
+/* ===== Actrices: en el celular las letras van en un desplegable ===== */
+.letras-toggle { display: none; }
+@media (max-width: 767px) {
+  .letras-desplegable { margin-bottom: var(--espacio-md); text-align: center; }
+  .letras-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 40px;
+    padding: 0 18px;
+    border-radius: var(--radio-pill);
+    border: 1px solid var(--color-borde);
+    background: var(--color-superficie);
+    color: var(--color-texto);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .letras-toggle strong { color: var(--color-primario-hover); }
+  .letras-flecha { transition: transform 0.2s ease; }
+  .letras-desplegable.abierto .letras-flecha { transform: rotate(180deg); }
+  .letras-desplegable .letras-filtro { display: none; margin: var(--espacio-sm) 0 0; }
+  .letras-desplegable.abierto .letras-filtro { display: flex; }
+}
+
+/* ===== Continuar viendo (guardado en el navegador, sin cuenta) ===== */
+.aviso-continuar {
+  max-width: 720px;
+  margin: var(--espacio-sm) auto;
+  padding: var(--espacio-sm) var(--espacio-md);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--espacio-sm);
+  border-radius: var(--radio-md, 12px);
+  border: 1px solid var(--color-borde);
+  background: var(--color-superficie);
+  color: var(--color-texto);
+  text-align: center;
+}
+.aviso-continuar-botones { display: flex; flex-wrap: wrap; gap: var(--espacio-xs); justify-content: center; }
+.aviso-continuar-no {
+  min-height: 40px; padding: 0 14px;
+  border-radius: var(--radio-pill);
+  border: 1px solid var(--color-borde);
+  background: transparent; color: var(--color-texto);
+  font: inherit; cursor: pointer;
+}
+.seguir-viendo { max-width: 340px; margin: var(--espacio-xs) auto; text-align: center; }
+.seguir-viendo summary {
+  display: inline-block; cursor: pointer; list-style: none;
+  padding: 4px 14px; font-size: 0.9rem;
+  border-radius: var(--radio-pill);
+  border: 1px solid var(--color-borde);
+  color: var(--color-texto); opacity: 0.85;
+}
+.seguir-viendo summary::-webkit-details-marker { display: none; }
+/* Al abrirse: una cajita chica con scroll (unas 3 filas visibles), no una lista enorme */
+.seguir-viendo ul {
+  list-style: none; margin: 4px 0 0; padding: 3px;
+  display: flex; flex-direction: column; gap: 1px;
+  max-height: 6.6rem; overflow-y: auto;
+  border: 1px solid var(--color-borde);
+  border-radius: 12px;
+  background: var(--color-superficie);
+}
+.seguir-viendo li { display: flex; align-items: center; border-radius: 8px; }
+.seguir-viendo a {
+  flex: 1; min-width: 0;
+  padding: 4px 8px;
+  font-size: 0.8rem; text-align: left;
+  color: var(--color-texto); text-decoration: none;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.seguir-viendo-quitar {
+  flex: none; width: 22px; height: 22px; margin-right: 2px;
+  display: inline-flex; align-items: center; justify-content: center;
+  border: none; border-radius: 50%;
+  background: transparent; color: var(--color-texto);
+  font-size: 0.7rem; line-height: 1; cursor: pointer; opacity: 0.6;
+}
+.seguir-viendo-quitar:hover, .seguir-viendo-quitar:focus-visible { opacity: 1; background: var(--color-borde); }
+
+/* Enlace a la página propia de la actriz (dentro de la ficha) y ship como enlace */
+.ficha-actriz-pagina {
+  display: inline-block; font-size: 0.95rem;
+  color: var(--color-texto); text-decoration: underline; text-underline-offset: 3px;
+}
+a.badge-ship { text-decoration: none; }
+a.tarjeta-actriz { text-decoration: none; }
+a.tarjeta-ship { text-decoration: none; }
+
+/* ===== EXTRAS: DESPLEGABLE DE PRODUCTORAS ===== */
+/* Misma línea que los buscadores del sitio (píldora rosita, bordecito suave), pero más compacto.
+   Medidas pensadas como las de los "chips" de filtro: ~32 px de alto, letra chica en negrita,
+   8 px entre chips. */
+.productoras-caja {
+  display: flex;
+  justify-content: center;
+  margin: 22px 0 30px;
+}
+.productoras {
+  position: relative;
+  width: min(320px, 100%);
+  margin-left: auto;
+  margin-right: auto;
+}
+.productoras-boton {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 46px;
+  background: var(--color-fondo-alt);
+  border: 1.5px solid var(--color-borde);
+  border-radius: 999px;
+  color: var(--color-texto);
+  font-family: var(--fuente-base);
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  text-align: center;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.productoras-boton::-webkit-details-marker { display: none; }
+.productoras-boton::marker { content: ""; }
+.productoras-boton:hover,
+.productoras[open] .productoras-boton {
+  border-color: var(--color-primario);
+  box-shadow: 0 0 0 3px rgba(236, 31, 127, 0.12);
+}
+.productoras-boton:focus-visible { outline: 2px solid var(--color-primario); outline-offset: 2px; }
+.productoras-icono { font-size: 1rem; }
+.productoras-texto {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.productoras-texto strong { color: var(--color-primario); font-weight: 800; }
+.productoras-flecha {
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  margin-top: -12px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-degradado);
+  color: #fff;
+  font-size: 0.75rem;
+  transition: transform 0.25s ease;
+}
+.productoras[open] .productoras-flecha { transform: rotate(180deg); }
+
+.productoras-panel {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 10px);
+  left: 50%;
+  width: min(440px, 92vw);
+  margin-left: calc(min(440px, 92vw) / -2);
+  padding: 16px;
+  background: var(--color-superficie);
+  border: 1.5px solid var(--color-borde);
+  border-radius: 20px;
+  box-shadow: 0 18px 44px rgba(122, 43, 190, 0.2);
+  animation: productoras-abrir 0.18s ease-out;
+}
+@keyframes productoras-abrir {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.productoras-buscar {
+  display: block;
+  width: 100%;
+  padding: 8px 16px;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--color-texto);
+  background: var(--color-fondo-alt);
+  border: 1px solid var(--color-borde);
+  border-radius: 999px;
+}
+.productoras-buscar:focus { outline: 2px solid var(--color-primario); outline-offset: 1px; }
+
+.productoras-lista {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 2px;
+  max-height: min(44vh, 280px);
+  overflow-y: auto;
+}
+.productoras-item a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 5px 14px;
+  background: var(--color-superficie);
+  border: 1.5px solid var(--color-borde);
+  border-radius: 999px;
+  color: var(--color-texto);
+  font-size: 0.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease, transform 0.1s ease;
+}
+.productoras-total { font-weight: 600; opacity: 0.6; }
+.productoras-item a:hover,
+.productoras-item a:focus-visible {
+  border-color: var(--color-primario);
+  color: var(--color-primario);
+}
+.productoras-item a:active,
+.productoras-item a.pulsado,
+.productoras-item a.activo {
+  background: var(--color-degradado);
+  border-color: transparent;
+  color: #fff;
+}
+.productoras-item a:active { transform: scale(0.96); }
+.productoras-item a.activo::before,
+.productoras-item a.pulsado::before { content: "✓"; font-size: 0.75rem; }
+.productoras-item a.activo .productoras-total,
+.productoras-item a.pulsado .productoras-total { opacity: 0.9; }
+.productoras-vacio { margin: 12px 4px 2px; text-align: center; color: var(--color-texto-sec); font-size: 0.88rem; }
+
+
+/* Extras por productora: evitar huecos al final de grupos con cantidad impar. */
+.extras-grupo-tarjetas > .tarjeta-video-caja:last-child:nth-child(odd) {
+  grid-column: 1 / -1;
+}
+.extras-grupo-tarjetas.una-tarjeta > .tarjeta-video-caja {
+  grid-column: 1 / -1;
+}
+
+
+/* Decoración navideña temporal junto al logo Girls Love Play.
+   Se usa un <img> real en el encabezado para evitar que el pseudo-elemento
+   quede fuera del área visible según el ancho/flex del logo. */
+.site-header .logo {
+  position: relative;
+  overflow: visible;
+}
+.site-header .logo > img:first-child {
+  position: relative;
+  z-index: 1;
+}
+.site-header .logo > img.logo-navidad {
+  position: absolute;
+  z-index: 2;
+  display: block;
+  width: 128px;
+  height: 48px;
+  max-width: none;
+  object-fit: contain;
+  left: calc(100% + 4px);
+  top: -13px;
+  pointer-events: none;
+}
+@media (max-width: 899px) {
+  .site-header .logo > img.logo-navidad {
+    left: calc(50% + 58px);
+    top: -13px;
+    width: 112px;
+    height: 43px;
+  }
+}
