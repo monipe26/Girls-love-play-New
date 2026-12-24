@@ -1324,31 +1324,4 @@ a.tarjeta-ship { text-decoration: none; }
 }
 
 
-/* Decoración navideña temporal del logo Girls Love Play */
-.site-header .logo {
-  position: relative;
-  isolation: isolate;
-}
-.site-header .logo::after {
-  content: "";
-  position: absolute;
-  z-index: 0;
-  left: calc(100% + 2px);
-  top: -13px;
-  width: 128px;
-  height: 48px;
-  background: url("/assets/images/garland-navidad-glp.png") center / contain no-repeat;
-  pointer-events: none;
-}
-.site-header .logo img {
-  position: relative;
-  z-index: 1;
-}
-@media (max-width: 767px) {
-  .site-header .logo::after {
-    left: calc(50% + 48px);
-    top: -15px;
-    width: 112px;
-    height: 43px;
-  }
-}
+/* Logo navideño: la decoración está integrada en la propia imagen. */
