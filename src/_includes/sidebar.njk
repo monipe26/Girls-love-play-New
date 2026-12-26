@@ -12,11 +12,9 @@
   </section>
   {% endif %}
 
-  {# Serie destacada: la ÚLTIMA que subiste a series.json. El panel agrega las series nuevas arriba de todo,
-     así que se toma la primera de la lista (la primera que tenga sinopsis). Ya no depende del año. #}
-  {% set _conSinopsis = seriesTv | selectattr("sinopsis") %}
-  {% set ultimaSerie = (_conSinopsis | first) or (seriesTv | first) %}
-  {% for _s in seriesTv %}{% if _s.slug == site.serieDestacada %}{% set ultimaSerie = _s %}{% endif %}{% endfor %}
+  {# Serie destacada en portada: la primera de series.json. Dangerous Queen Special Edition
+     se coloca al inicio de esa lista para que aparezca aquí de forma directa y previsible. #}
+  {% set ultimaSerie = seriesTv | first %}
   {% if ultimaSerie.videos and ultimaSerie.videos.length %}{% set miniaturaId = ultimaSerie.videos[0] %}
   {% elif ultimaSerie.youtubeId %}{% set miniaturaId = ultimaSerie.youtubeId %}
   {% else %}{% set miniaturaId = "" %}{% endif %}
