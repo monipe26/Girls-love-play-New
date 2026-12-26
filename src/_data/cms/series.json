@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "titulo": "Dangerous Queen The Series Special Edition",
+      "slug": "dangerous-queen-special-edition",
+      "anio": 2026,
+      "genero": "Drama · Romance",
+      "sinopsis": "La historia de Queen y Bonita continúa entre el romance, la tensión emocional y nuevos conflictos que pondrán a prueba, una vez más, su relación.",
+      "portada": "/assets/images/series/Dangerous-Queen-Special-Edition.png",
+      "videos": [
+        "dArTEdCkBSw",
+        "NIbErLE0MIQ",
+        "uArvNnrcJno",
+        "eHvGsbv7Q48"
+      ]
+    },
+    {
       "titulo": "Shock Me Girls 2",
       "slug": "shock-me-girls-2",
       "anio": 2026,

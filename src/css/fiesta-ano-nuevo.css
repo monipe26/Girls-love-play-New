@@ -1,0 +1,8 @@
+/* Celebración de Año Nuevo GLP: confeti y serpentinas, sin textos. */
+#glp-ano-nuevo{position:fixed;inset:0;z-index:99999;pointer-events:none;overflow:hidden;opacity:1;transition:opacity .5s ease}
+#glp-ano-nuevo.glp-oculto{opacity:0}
+#glp-ano-nuevo .glp-cerrar{position:fixed;top:14px;right:14px;pointer-events:auto;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(25,18,30,.72);color:#fff;font:600 14px/1 system-ui,sans-serif;padding:10px 14px;cursor:pointer;box-shadow:0 2px 12px #0003}
+#glp-ano-nuevo .glp-particula{position:absolute;top:-12vh;left:var(--x);width:var(--w);height:var(--h);background:var(--c);opacity:.9;transform:rotate(var(--r));border-radius:var(--rad);animation:glp-caer var(--d) linear var(--delay) forwards;filter:drop-shadow(0 0 3px #fff6)}
+#glp-ano-nuevo .glp-brillo{width:5px!important;height:5px!important;border-radius:50%;box-shadow:0 0 9px 3px var(--c)}
+@keyframes glp-caer{0%{transform:translate3d(0,-5vh,0) rotate(0)}100%{transform:translate3d(var(--drift),115vh,0) rotate(850deg)}}
+@media(prefers-reduced-motion:reduce){#glp-ano-nuevo .glp-particula{animation-duration:1ms}}
