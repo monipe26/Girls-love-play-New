@@ -1,9 +1,9 @@
-/* Vista de prueba: añadir ?fiesta=preview a cualquier URL. Activación: 28/12/2026 al 02/01/2027. */
+/* Vista de prueba: añadir ?fiesta=preview a cualquier URL. Activación: 30/12/2026 al 02/01/2027. */
 (function(){
   var params=new URLSearchParams(window.location.search);
   var prueba=params.get('fiesta')==='preview';
   var ahora=new Date();
-  var inicio=new Date('2026-12-28T00:00:00');
+  var inicio=new Date('2026-12-30T00:00:00');
   var fin=new Date('2027-01-03T00:00:00');
   var activa=ahora>=inicio&&ahora<fin;
   if(!prueba&&!activa)return;
