@@ -287,7 +287,7 @@ if (reproductorSeriesTv) {
   });
 
   const srcDe = (serie, parte, conAutoplay, inicioSeg) => {
-    const comunes = `enablejsapi=1&playsinline=1&rel=0${conAutoplay ? "&autoplay=1" : ""}${inicioSeg ? "&start=" + Math.floor(inicioSeg) : ""}`;
+    const comunes = `enablejsapi=1&playsinline=1&rel=0${conAutoplay ? "&autoplay=1&mute=1" : ""}${inicioSeg ? "&start=" + Math.floor(inicioSeg) : ""}`;
     if (serie.playlist) {
       return `https://www.youtube.com/embed/videoseries?list=${serie.playlist}&${comunes}`;
     }
@@ -566,8 +566,9 @@ if (reproductorSeriesTv) {
   const tarjetaInicial = tarjetas.find((t) => t.classList.contains("activo")) || tarjetas[0];
   if (tarjetaInicial) {
     const inicial = leerSerie(tarjetaInicial);
-    // En la página propia de una serie (data-autoplay) el video arranca solo.
-    const conAutoplayInicial = esPaginaSerie;
+    // En Series, la primera serie de cada página paginada arranca sola.
+    // En la ficha individual también se mantiene el autoplay.
+    const conAutoplayInicial = true;
     // ¿Quedó a medio ver en este navegador? Entonces no arranca solo: ofrece continuar.
     let guardado = esPaginaSerie ? leerProgreso(claveSerie) : null;
     if (guardado && !inicial.playlist && guardado.i >= inicial.videos.length) guardado = null;

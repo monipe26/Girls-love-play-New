@@ -3,7 +3,7 @@ title: "Series"
 description: "Series con temática GL: mirá el capítulo y elegí la próxima serie sin salir de la página."
 layout: base.njk
 pagination:
-  data: seriesTv
+  data: seriesTvListado
   size: 10
   alias: seriesTvPagina
 permalink: "{{ '/series-gl/' if pagination.pageNumber == 0 else '/series-gl/' + (pagination.pageNumber + 1) + '/' }}"
@@ -18,7 +18,7 @@ permalink: "{{ '/series-gl/' if pagination.pageNumber == 0 else '/series-gl/' + 
 
   <section class="reproductor-principal" data-reproductor-series-tv aria-label="Reproductor de Series">
     <div class="video-wrapper">
-      <iframe src="https://www.youtube.com/embed/{{ srcInicial }}" title="{{ primera.titulo }}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
+      <iframe src="https://www.youtube.com/embed/{{ srcInicial }}{% if '?' in srcInicial %}&{% else %}?{% endif %}autoplay=1&mute=1&playsinline=1" title="{{ primera.titulo }}" loading="lazy" allow="autoplay; fullscreen" allowfullscreen></iframe>
     </div>
 
     <p class="reproductor-titulo">Reproduciendo ahora: {{ primera.titulo }} ({{ primera.anio }})</p>
