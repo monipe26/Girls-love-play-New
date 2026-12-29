@@ -1,6 +1,14 @@
 {
   "items": [
     {
+      "youtubeId": "5ZxEKVDFuV8",
+      "titulo": "[Official Trailer] Love’s Echoes ให้รักกังวานในใจ",
+      "slug": "loves-echoes",
+      "sinopsis": "Clara y New se reencuentran al adaptar una novela de New. Viejos malentendidos y una verdad sobre su audición pondrán a prueba su vínculo y abrirán la puerta a algo más.",
+      "portada": "/assets/images/calendario/loves-echoes-poster.webp",
+      "canal": "GMMTV"
+    },
+    {
       "youtubeId": "6zTkAcXZIxg",
       "titulo": "Official Trailer | Dangerous Queen The Series Special Edition | S.nur Entertainment",
       "slug": "dangerous-queen-special-edition-thai-gl",
@@ -114,13 +122,6 @@
       "youtubeId": "59xj48qtdJU",
       "titulo": "Be Mine รักนี้เป็นของเธอ",
       "slug": "be-mine-gmmtv"
-    },
-    {
-      "youtubeId": "5ZxEKVDFuV8",
-      "titulo": "Love's Echoes",
-      "slug": "loves-echoes",
-      "sinopsis": "Clara y New se reencuentran al adaptar una novela de New. Viejos malentendidos y una verdad sobre su audición pondrán a prueba su vínculo y abrirán la puerta a algo más.",
-      "portada": "/assets/images/calendario/loves-echoes-poster.webp"
     },
     {
       "youtubeId": "WrPrBNo_7jA",
