@@ -120,16 +120,33 @@
       "nacionalidad": "Tailandesa",
       "series": [
         {
-          "titulo": "4 Elements: The Earth (2026), 4 Elements: The Fire (2026), 4 Elements: The Water (2026), 4 Elements: The Air",
+          "titulo": "Somewhere Somehow",
+          "anio": "2025"
+        },
+        {
+          "titulo": "4 Elements: The Earth",
           "anio": "2026"
         },
         {
-          "titulo": "Somewhere Somehow",
-          "anio": "2025"
+          "titulo": "4 Elements: The Water",
+          "anio": "2026"
+        },
+        {
+          "titulo": "4 Elements: The Air",
+          "anio": "2026"
+        },
+        {
+          "titulo": "4 Elements: The Fire",
+          "anio": "2026"
+        },
+        {
+          "titulo": "Sweet Bond",
+          "anio": "2027 · Próximamente"
         }
       ],
       "instagram": "https://www.instagram.com/applelapisara",
-      "shipSlug": "applemim-gl-ship"
+      "shipSlug": "applemim-gl-ship",
+      "biografia": "Apple Lapisara Intarasut es una actriz y cantante tailandesa que inició su camino artístico en 2011, cuando participó en la séptima temporada del concurso musical The Star. Desde entonces ha desarrollado una carrera que abarca la actuación y la música. También cursó estudios de Actuación y Dirección en la Facultad de Bellas Artes de la Universidad Srinakharinwirot.\n\nSu llegada al género Girls Love se produjo con Somewhere Somehow (2025), donde interpretó a Prae, la prima de Peem. En 2026 asumió el papel de Din (Kasama Watinwanich) en 4 Elements: The Earth, junto a Mim Panthita, quien interpretó a Rose. La historia dio inicio a la pareja artística AppleMim, que volvió a reunirse en las demás entregas del universo 4 Elements: The Water, The Air y The Fire.\n\nMás adelante, Apple y Mim fueron anunciadas como protagonistas de Sweet Bond, un nuevo proyecto Girls Love que volverá a reunirlas en pantalla."
     },
     {
       "nombre": "Arhoung Nattawadee Pipobpornchai",
@@ -141,16 +158,17 @@
       "nacionalidad": "Tailandesa",
       "series": [
         {
-          "titulo": "Love of Secret",
-          "anio": "2022"
-        },
-        {
           "titulo": "Queendom",
           "anio": "2025"
+        },
+        {
+          "titulo": "Lucky One: When Heaven Sent You",
+          "anio": "2027 · Próximamente"
         }
       ],
       "instagram": "https://www.instagram.com/arhoungg",
-      "shipSlug": "Pamy-Arhoung-gl-ship"
+      "shipSlug": "Pamy-Arhoung-gl-ship",
+      "biografia": "Arhoung Nattawadee Pipobpornchai es una actriz y cantante tailandesa originaria de Chiang Mai. Antes de dedicarse a la actuación, formó parte de Violet Wink, un grupo femenino de idols al que se unió en 2019 como la integrante más joven. En julio de 2020 dejó la agrupación para concentrarse en su preparación académica.\n\nEn 2025 se incorporó a Mine Media Production y dio un nuevo paso en su carrera artística con Queendom, su primer protagónico dentro del género Girls Love. Allí interpretó a Rey, una joven actriz que vuelve a encontrarse con Print, su antigua rival escolar, cuando ambas son elegidas para protagonizar una misma serie. Un inesperado intercambio de cuerpos transforma por completo la relación entre ellas.\n\nEn la ficción compartió protagonismo con Pam Tarradee Watancharoen, quien interpretó a Print. La dupla dio origen a la pareja artística conocida como PamArhoung, que reunió a seguidores del GL tailandés.\n\nArhoung volverá al género con Lucky One: When Heaven Sent You, una producción anunciada para 2027 en la que compartirá protagonismo con Zara Rada Sommer."
     },
     {
       "nombre": "Arling Angsumalee Inchai",
