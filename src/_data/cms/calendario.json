@@ -59,6 +59,12 @@
       "titulo": "Oxytoxin",
       "tipo": "Serie",
       "portada": "/assets/images/calendario/oxytoxin-cd.jpg"
+    },
+    {
+      "tipo": "Serie",
+      "fecha": "2027-01-16",
+      "titulo": "Love's Echoes",
+      "portada": "/assets/images/calendario/loves-echoes-poster.webp"
     }
   ]
 }

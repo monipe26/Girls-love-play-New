@@ -14,10 +14,12 @@ ogTipo: articulo
       <li aria-current="page">{{ title | truncar(60) }}</li>
     </ol>
   </nav>
+  {% if imagen %}
   <figure class="articulo-figura">
     <img src="{{ imagen }}" alt="{{ imagenAlt or title }}" width="{{ _dim.w if _dim else 800 }}" height="{{ _dim.h if _dim else 450 }}" class="articulo-imagen">
     {% if imagenPie %}<figcaption class="articulo-pie-foto">{{ imagenPie }}</figcaption>{% endif %}
   </figure>
+  {% endif %}
   <p class="articulo-fecha">
     <time datetime="{{ page.date }}">📅 {{ page.date | readableDate }}</time>
     <span class="articulo-separador">·</span>
