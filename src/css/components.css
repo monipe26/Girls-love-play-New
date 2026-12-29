@@ -1326,3 +1326,16 @@ a.tarjeta-ship { text-decoration: none; }
 
 
 /* Logo navideño: la decoración está integrada en la propia imagen. */
+
+
+/* ===== BIOGRAFÍA DE ACTRICES: separación y texto justificado ===== */
+.ficha-actriz-biografia h2 {
+  margin: 0 0 0.85rem;
+}
+
+.ficha-actriz-biografia p {
+  margin: 0;
+  text-align: justify;
+  text-justify: inter-word;
+  line-height: 1.7;
+}
