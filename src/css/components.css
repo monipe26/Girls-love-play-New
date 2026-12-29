@@ -995,6 +995,7 @@ body.modal-actriz-abierto { overflow: hidden; }
   margin: 0 0 var(--espacio-xs);
 }
 .ficha-actriz-seccion p { margin: 0; font-size: 0.9rem; line-height: 1.5; }
+.ficha-actriz-seccion h2 + p { margin-top: var(--espacio-sm); }
 
 .ficha-actriz-badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .badge-serie,
