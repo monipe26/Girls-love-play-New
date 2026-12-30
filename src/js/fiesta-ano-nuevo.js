@@ -27,7 +27,7 @@
         p.style.setProperty('--c',colores[Math.floor(Math.random()*colores.length)]);
         p.style.setProperty('--r',Math.random()*180+'deg');
         p.style.setProperty('--rad',i%7===0?'50%':'1px');
-        p.style.setProperty('--d',(6+Math.random()*3)+'s');
+        p.style.setProperty('--d',(4.5+Math.random()*1.5)+'s');
         p.style.setProperty('--delay',(Math.random()*1.5)+'s');
         p.style.setProperty('--drift',(-70+Math.random()*140)+'px');
         capa.appendChild(p);
@@ -41,7 +41,7 @@
       }
     }
     document.body.appendChild(capa);
-    var temporizador=setTimeout(finalizar,reducido?1200:8500);
+    var temporizador=setTimeout(finalizar,reducido?1200:6000);
     function finalizar(){
       clearTimeout(temporizador);capa.classList.add('glp-oculto');
       setTimeout(function(){capa.remove()},550);
