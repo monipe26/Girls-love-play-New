@@ -114,12 +114,21 @@ a.tarjeta-serie-tv-btn { display: inline-block; text-decoration: none; }
   .btn-nav-episodio { font-size: 0.72rem; padding: 9px 5px; }
 }
 
-/* ===== LOGO MÁS GRANDE ===== */
-.logo img { height: 52px; }
-.footer-logo img { height: 44px; }
+/* ===== LOGO: tamaño visible y proporcionado en todos los dispositivos ===== */
+.logo img {
+  height: 58px;
+  width: auto;
+  max-width: min(42vw, 220px);
+}
+.footer-logo img {
+  height: 50px;
+  width: auto;
+  max-width: min(52vw, 220px);
+}
 @media (min-width: 900px) {
-  /* En PC el header va en una sola fila con el menú, por eso queda un poco más chico */
-  .logo img { height: 46px; }
+  /* Mantiene presencia en el encabezado sin desplazar el menú de escritorio. */
+  .logo img { height: 54px; max-width: 190px; }
+  .footer-logo img { height: 50px; }
 }
 
 /* ===== MÁS AIRE ENTRE LA BOTONERA (♥) Y LA SINOPSIS ===== */
