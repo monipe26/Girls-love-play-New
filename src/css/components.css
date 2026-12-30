@@ -18,7 +18,7 @@
 .menu-principal { order: 4; }
 .search-form { order: 5; }
 
-.logo img { height: 34px; width: auto; }
+.logo img { height: 44px; width: auto; }
 
 .menu-toggle {
   width: 32px; height: 24px;
@@ -1068,14 +1068,10 @@ body.modal-actriz-abierto { overflow: hidden; }
 .btn-instalar-app[hidden], .aviso-instalar-ios[hidden] { display: none; }
 .aviso-instalar-ios { margin-top: var(--espacio-xs); font-size: 0.8rem; color: rgba(255,255,255,0.85); }
 
-/* ===== Resplandor blanco suave del logotipo (sin alterar su diseño) ===== */
-.logo img,
-.footer-logo img {
-  filter: drop-shadow(0 0 7px rgba(255, 255, 255, 0.24));
-}
+/* ===== Modo oscuro: el logo se ilumina un poquito ===== */
 html[data-tema="oscuro"] .logo img,
 html[data-tema="oscuro"] .footer-logo img {
-  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.30));
+  filter: drop-shadow(0 0 5px rgba(255, 79, 168, 0.55)) drop-shadow(0 0 14px rgba(190, 130, 255, 0.35));
 }
 
 /* ===== Actrices: letras centradas en el celular ===== */
