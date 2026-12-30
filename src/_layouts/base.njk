@@ -10,9 +10,12 @@
     gtag('js', new Date());
     gtag('config', 'G-RPZ4XSDK4N');
   </script>
-  {% if not page.url.startsWith('/catalogo/') and not page.url.startsWith('/extra/') and not page.url.startsWith('/extras/') %}
+  {# Google AdSense: solo secciones editoriales; nunca Series ni Extras. #}
+  {% set rutaAdSense = page.url | default("") %}
+  {% if not rutaAdSense.startsWith("/series-gl/") and not rutaAdSense.startsWith("/series/") and not rutaAdSense.startsWith("/extra/") and not rutaAdSense.startsWith("/extras/") %}
   <meta name="google-adsense-account" content="ca-pub-9087491386478357">
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9087491386478357" crossorigin="anonymous"></script>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9087491386478357"
+       crossorigin="anonymous"></script>
   {% endif %}
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <!-- Modo oscuro: se aplica ANTES de dibujar la página para que no haya destello blanco al cambiar de sección -->

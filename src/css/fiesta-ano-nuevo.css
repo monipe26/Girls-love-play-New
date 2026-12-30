@@ -1,14 +1,12 @@
-/* Celebración de Año Nuevo GLP: confeti, destellos y serpentinas suaves. */
+/* Celebración de Año Nuevo GLP: confeti y destellos breves, sin bloquear la navegación. */
 #glp-ano-nuevo{position:fixed;inset:0;z-index:99999;pointer-events:none;overflow:hidden;opacity:1;transition:opacity .5s ease}
 #glp-ano-nuevo.glp-oculto{opacity:0}
-#glp-ano-nuevo .glp-cerrar,#glp-ano-nuevo .glp-desactivar{position:fixed;top:14px;pointer-events:auto;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(25,18,30,.72);color:#fff;font:600 13px/1 system-ui,sans-serif;padding:9px 12px;cursor:pointer;box-shadow:0 2px 12px #0003}
-#glp-ano-nuevo .glp-cerrar{right:14px;font-size:17px}
-#glp-ano-nuevo .glp-desactivar{right:54px}
-#glp-ano-nuevo .glp-particula{position:absolute;top:-12vh;left:var(--x);width:var(--w);height:var(--h);background:var(--c);opacity:.72;transform:rotate(var(--r));border-radius:var(--rad);animation:glp-caer var(--d) linear var(--delay) forwards;filter:drop-shadow(0 0 3px #fff4)}
+#glp-ano-nuevo .glp-cerrar{position:fixed;top:14px;right:14px;pointer-events:auto;border:1px solid rgba(255,255,255,.65);border-radius:999px;background:rgba(25,18,30,.72);color:#fff;font:600 14px/1 system-ui,sans-serif;padding:10px 14px;cursor:pointer;box-shadow:0 2px 12px #0003}
+#glp-ano-nuevo .glp-particula{position:absolute;top:-12vh;left:var(--x);width:var(--w);height:var(--h);background:var(--c);opacity:.82;transform:rotate(var(--r));border-radius:var(--rad);animation:glp-caer var(--d) linear var(--delay) forwards;filter:drop-shadow(0 0 3px #fff6)}
 #glp-ano-nuevo .glp-brillo{width:5px!important;height:5px!important;border-radius:50%;box-shadow:0 0 9px 3px var(--c)}
-#glp-ano-nuevo .glp-estrella{position:absolute;left:var(--x);top:var(--y);width:3px;height:3px;border-radius:50%;background:#fff;opacity:0;box-shadow:0 0 7px 3px #f6d9ff;animation:glp-destello 1.7s ease-in-out var(--delay) 2 both}
-#glp-ano-nuevo .glp-estrella:before,#glp-ano-nuevo .glp-estrella:after{content:"";position:absolute;left:1px;top:-5px;width:1px;height:13px;background:#fff;box-shadow:0 0 4px #fff}
+#glp-ano-nuevo .glp-estrella{position:absolute;width:4px;height:4px;background:#fff;border-radius:50%;opacity:0;box-shadow:0 0 7px 3px #fff,0 0 15px 5px #f3c8ff;animation:glp-destello 1.7s ease-in-out infinite}
+#glp-ano-nuevo .glp-estrella:before,#glp-ano-nuevo .glp-estrella:after{content:"";position:absolute;background:#fff;left:1.5px;top:-5px;width:1px;height:14px;box-shadow:0 0 4px #fff}
 #glp-ano-nuevo .glp-estrella:after{transform:rotate(90deg)}
 @keyframes glp-caer{0%{transform:translate3d(0,-5vh,0) rotate(0)}100%{transform:translate3d(var(--drift),115vh,0) rotate(850deg)}}
-@keyframes glp-destello{0%,100%{opacity:0;transform:scale(.35)}45%,60%{opacity:.9;transform:scale(1.35)}}
-@media(prefers-reduced-motion:reduce){#glp-ano-nuevo{display:none!important}}
+@keyframes glp-destello{0%,100%{opacity:0;transform:scale(.35)}45%,60%{opacity:.85;transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){#glp-ano-nuevo .glp-particula,#glp-ano-nuevo .glp-estrella{animation:none;opacity:0}}
