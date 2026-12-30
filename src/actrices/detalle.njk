@@ -33,7 +33,7 @@ eleventyExcludeFromCollections: true
   {% if actriz.biografia %}
   <div class="ficha-actriz-seccion ficha-actriz-biografia">
     <h2>📝 Biografía</h2>
-    <p>{{ actriz.biografia }}</p>
+    <p>{{ actriz.biografia | safe | replace("\n\n", "</p><p>") | replace("\n", " ") }}</p>
   </div>
   {% endif %}
 
