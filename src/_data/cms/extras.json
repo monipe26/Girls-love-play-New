@@ -2,28 +2,33 @@
   "items": [
     {
       "youtubeId": "tBdYhzJXa9s",
-      "titulo": "REACTION : “ �������� ���������� | รักนี้ตีตรา EP.8 ❤️‍🔥💍 ”",
-      "slug": "extra-tbdyhzjxa9s"
+      "titulo": "REACTION: “LOVE BOUND | รักนี้ตีตรา EP.8 ❤️‍🔥💍”",
+      "slug": "reaction-love-bound-ep-8",
+      "fijo": true
     },
     {
       "youtubeId": "b8DkpMNRXrY",
       "titulo": "REACT #OxytoxinSeriesEP8 🕶️📹 | Mission จับโจรแอบถ่ายเริ่ม!!📸",
-      "slug": "extra-b8dkpmnrxry"
+      "slug": "react-oxytoxin-series-ep-8",
+      "fijo": true
     },
     {
       "youtubeId": "K7i2C-F3wUc",
       "titulo": "Behind The Scenes | จ้างรักเจ้านาย Buy My Boss EP.4",
-      "slug": "extra-k7i2c-f3wuc"
+      "slug": "buy-my-boss-ep-4-behind-the-scenes",
+      "fijo": true
     },
     {
       "youtubeId": "VWHwi0QhVuA",
-      "titulo": "REACTION FANS EP.8 💬 ������ ��������������. ���� ����������.",
-      "slug": "extra-vwhwi0qhvua"
+      "titulo": "REACTION FANS EP.8",
+      "slug": "reaction-fans-ep-8",
+      "fijo": true
     },
     {
       "youtubeId": "ASaRJJEjdCU",
       "titulo": "REACTION MV - ของขวัญที่แสนพิเศษ - (Bliss) | North Star All Star | Official MV",
-      "slug": "extra-asarjjejdcu"
+      "slug": "reaction-mv-bliss-north-star-all-star",
+      "fijo": true
     },
     {
       "youtubeId": "bmhMdv21UfY",
@@ -38,15 +43,15 @@
       "fijo": true
     },
     {
-      "youtubeId": "JjoB3mTAOuQ",
-      "titulo": "[LenaMiu Fan Benefit Tour in Tokyo] - คริสต์มาสที่มีเธอ อะไรก็ดีไปหมด",
-      "slug": "lenamiu-fan-benefit-tour-in-tokyo",
+      "youtubeId": "61fJDsNven4",
+      "titulo": "REACCIÓN a ฮักนะ My Boss (My Boss I Love You) EP.5 | Yoshi Rinrada",
+      "slug": "reaccion-my-boss-i-love-you-ep-5-yoshi-rinrada",
       "fijo": true
     },
     {
-      "youtubeId": "61fJDsNven4",
-      "titulo": "REACCIÓN a ฮักนะ My Boss (My Boss I Love You) EP.5 | Yoshi Rinrada",
-      "slug": "reaccion-my-boss-i-love-you-ep-5-yoshi-rinrada"
+      "youtubeId": "JjoB3mTAOuQ",
+      "titulo": "[LenaMiu Fan Benefit Tour in Tokyo] - คริสต์มาสที่มีเธอ อะไรก็ดีไปหมด",
+      "slug": "lenamiu-fan-benefit-tour-in-tokyo"
     },
     {
       "youtubeId": "QkQ-iEyoU78",

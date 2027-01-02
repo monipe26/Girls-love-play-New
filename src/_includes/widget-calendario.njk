@@ -7,6 +7,7 @@
     {% for e in proximosEstrenos %}
     <li>
       <span class="fecha-caja"><strong>{{ e.dia }}</strong>{{ e.mes }}</span>
+      {% if e.portada %}<img class="cal-portada-mini" src="{{ e.portada }}" alt="Portada de {{ e.titulo }}" width="44" height="62" loading="lazy" decoding="async">{% endif %}
       <div><p>{{ e.titulo }}</p><span>{{ e.tipo }}</span></div>
     </li>
     {% endfor %}

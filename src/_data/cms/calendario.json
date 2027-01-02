@@ -65,6 +65,18 @@
       "fecha": "2027-01-16",
       "titulo": "Love's Echoes",
       "portada": "/assets/images/calendario/loves-echoes-poster.webp"
+    },
+    {
+      "tipo": "Especial",
+      "fecha": "2027-01-16",
+      "titulo": "Shades Special Episode",
+      "portada": "/assets/images/calendario/shades-special-episode.webp"
+    },
+    {
+      "tipo": "Serie",
+      "fecha": "2027-01-28",
+      "titulo": "Last Call",
+      "portada": "/assets/images/calendario/last-call.webp"
     }
   ]
 }
